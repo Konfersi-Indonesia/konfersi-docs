@@ -15,7 +15,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const errors = []
 const warnings = []
 const fail = (msg) => errors.push(msg)
-// Release mode (uat, main and vX.Y.Z tags): the pages in release-scope.json must be drafts there, and nothing
+// Release mode (main and vX.Y.Z tags): the pages in release-scope.json must be drafts there, and nothing
 // still under legal review may be published. stg runs without it and publishes everything.
 const RELEASE = process.argv.includes('--release') || process.env.DOCS_RELEASE === '1'
 let scopeEntries = []
@@ -195,7 +195,7 @@ for (const { locale, where, slug, anchor, target } of anchorChecks) {
 // ── Drafts are never published, so nothing public may point at one ──
 // Checked against the release too, on every branch: a page the release publishes may not link to a page the release
 // scope leaves out (it is a draft there), unless that scope entry says `links: "text"` (the backend shows the link
-// text only). So a PR into stg fails for a link that would dangle on uat / production, not only the promotion.
+// text only). So a PR into stg fails for a link that would dangle on production, not only the promotion.
 for (const { locale, where, from, to, kind } of edges) {
   const fromStatus = statusBySlug[locale][from]
   const toStatus = statusBySlug[locale][to]

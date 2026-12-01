@@ -1,7 +1,7 @@
 # konfersi-docs CI/CD (Gitea Actions). Self-contained: needs no access to other (private) repos.
 #
 #   validate  every push / PR: frontmatter, en↔id parity, links, allowed HTML, stable slugs exist in the nav
-#   publish   push to stg, uat or main (or a manual dispatch on one of them):
+#   publish   push to stg or main (or a manual dispatch on one of them):
 #               1. mirror the branch → the same branch of the public GitHub repo over SSH with a
 #                  repo-scoped deploy key (backends read raw files from there; git.konfersi.com is internal-only)
 #               2. for each env in DOCS_SYNC_ENVS_<BRANCH>: signed, commit-pinned sync on that backend + API smoke
@@ -12,8 +12,7 @@
 #               2. mirror refs/tags/<tag> to GitHub (same deploy key)
 #               3. for each env in DOCS_SYNC_ENVS_RELEASE: signed sync pinned to the tag + API smoke
 #                  (docs version shown there: the tag). Unset → notice, mirror only.
-#   Branches: PRs merge to stg (stg backend: DOCS_SOURCE_REF=stg), stg → uat (uat backend: DOCS_SOURCE_REF=uat),
-#   uat → main, then a release tag on main. Smoke/production follow the release tag (their DOCS_SOURCE_REF is
+#   Branches: PRs merge to stg (stg backend: DOCS_SOURCE_REF=stg), stg → main, then a release tag on main. Smoke/production follow the release tag (their DOCS_SOURCE_REF is
 #   the tag, set by the release pipeline). A branch without DOCS_SYNC_ENVS_<BRANCH> only mirrors.
 #   Only publish/release fetch branch or tag refs; validate checks out the commit alone (PR runs have no branch).
 #
@@ -22,18 +21,18 @@
 #
 # Secrets (repo → Settings → Actions → Secrets):
 #   GH_MIRROR_DEPLOY_KEY                     private key of the GitHub deploy key (write) on the mirror repo
-#   DOCS_WEBHOOK_SECRET_STG|UAT|PRODUCTION   same value as the backend's DOCS_WEBHOOK_SECRET_<ENV> / Worker secret
+#   DOCS_WEBHOOK_SECRET_STG|PRODUCTION       same value as the backend's DOCS_WEBHOOK_SECRET_<ENV> / Worker secret
 # Variables (repo → Settings → Actions → Variables):
 #   DOCS_GITHUB_MIRROR                       owner/repo of the public mirror, e.g. Konfersi-Indonesia/konfersi-docs
-#   DOCS_SYNC_ENVS_STG | _UAT | _MAIN        space-separated envs to sync after that branch publishes, e.g. "stg"
+#   DOCS_SYNC_ENVS_STG | _MAIN               space-separated envs to sync after that branch publishes, e.g. "stg"
 #   DOCS_SYNC_ENVS_RELEASE                   envs that follow release tags, e.g. "production" (unset = mirror only)
-#   DOCS_API_BASE_STG|UAT|PRODUCTION         backend origin per env (workers.dev or another host not behind CF Access)
+#   DOCS_API_BASE_STG|PRODUCTION             backend origin per env (workers.dev or another host not behind CF Access)
 
 name: CI
 
 on:
   push:
-    branches: [stg, uat, main]
+    branches: [stg, main]
   pull_request:
   workflow_dispatch:
   release:
@@ -49,9 +48,9 @@ defaults:
 
 jobs:
   validate:
-    # 2026-12-01: in a run that publishes (stg / uat / main push or dispatch, a release), validate (a few seconds, no
+    # 2026-12-01: in a run that publishes (stg / main push or dispatch, a release), validate (a few seconds, no
     # install) runs on the `deploy` runner too, so the publish never waits behind PR tests; PRs stay on ubuntu-latest.
-    runs-on: ${{ (((github.ref == 'refs/heads/stg' || github.ref == 'refs/heads/uat' || github.ref == 'refs/heads/main') && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')) || github.event_name == 'release' || (github.event_name == 'workflow_dispatch' && startsWith(github.ref, 'refs/tags/v'))) && 'deploy' || 'ubuntu-latest' }}
+    runs-on: ${{ (((github.ref == 'refs/heads/stg' || github.ref == 'refs/heads/main') && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')) || github.event_name == 'release' || (github.event_name == 'workflow_dispatch' && startsWith(github.ref, 'refs/tags/v'))) && 'deploy' || 'ubuntu-latest' }}
     steps:
       - name: Checkout
         env:
@@ -82,15 +81,15 @@ jobs:
       - name: Validate docs
         run: |
           set -euo pipefail
-          # Release branches (uat, main), release tags and PRs into them publish only release-scope.json's scope.
+          # The release branch (main), release tags and PRs into them publish only release-scope.json's scope.
           case "${GITHUB_REF}|${GITHUB_BASE_REF:-}" in
-            refs/heads/uat\|*|refs/heads/main\|*|refs/tags/v*|*\|uat|*\|main) node scripts/validate.mjs --release ;;
+            refs/heads/main\|*|refs/tags/v*|*\|main) node scripts/validate.mjs --release ;;
             *) node scripts/validate.mjs ;;
           esac
 
   publish:
     needs: validate
-    if: (github.ref == 'refs/heads/stg' || github.ref == 'refs/heads/uat' || github.ref == 'refs/heads/main') && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    if: (github.ref == 'refs/heads/stg' || github.ref == 'refs/heads/main') && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     # 2026-12-01: deploy runner label (k3s-runner-3 serves only `deploy`), so a publish never waits behind PR tests.
     runs-on: deploy
     steps:
@@ -160,13 +159,10 @@ jobs:
         if: env.STALE != '1'
         env:
           DOCS_SYNC_ENVS_STG: "${{ vars.DOCS_SYNC_ENVS_STG }}"
-          DOCS_SYNC_ENVS_UAT: "${{ vars.DOCS_SYNC_ENVS_UAT }}"
           DOCS_SYNC_ENVS_MAIN: "${{ vars.DOCS_SYNC_ENVS_MAIN }}"
           DOCS_API_BASE_STG: "${{ vars.DOCS_API_BASE_STG }}"
-          DOCS_API_BASE_UAT: "${{ vars.DOCS_API_BASE_UAT }}"
           DOCS_API_BASE_PRODUCTION: "${{ vars.DOCS_API_BASE_PRODUCTION }}"
           DOCS_WEBHOOK_SECRET_STG: "${{ secrets.DOCS_WEBHOOK_SECRET_STG }}"
-          DOCS_WEBHOOK_SECRET_UAT: "${{ secrets.DOCS_WEBHOOK_SECRET_UAT }}"
           DOCS_WEBHOOK_SECRET_PRODUCTION: "${{ secrets.DOCS_WEBHOOK_SECRET_PRODUCTION }}"
         run: |
           set -euo pipefail
@@ -271,11 +267,9 @@ jobs:
         env:
           DOCS_SYNC_ENVS_RELEASE: "${{ vars.DOCS_SYNC_ENVS_RELEASE }}"
           DOCS_API_BASE_STG: "${{ vars.DOCS_API_BASE_STG }}"
-          DOCS_API_BASE_UAT: "${{ vars.DOCS_API_BASE_UAT }}"
           DOCS_API_BASE_SMOKE: "${{ vars.DOCS_API_BASE_SMOKE }}"
           DOCS_API_BASE_PRODUCTION: "${{ vars.DOCS_API_BASE_PRODUCTION }}"
           DOCS_WEBHOOK_SECRET_STG: "${{ secrets.DOCS_WEBHOOK_SECRET_STG }}"
-          DOCS_WEBHOOK_SECRET_UAT: "${{ secrets.DOCS_WEBHOOK_SECRET_UAT }}"
           DOCS_WEBHOOK_SECRET_SMOKE: "${{ secrets.DOCS_WEBHOOK_SECRET_SMOKE }}"
           DOCS_WEBHOOK_SECRET_PRODUCTION: "${{ secrets.DOCS_WEBHOOK_SECRET_PRODUCTION }}"
         run: |

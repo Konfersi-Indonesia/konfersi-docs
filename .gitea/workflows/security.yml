@@ -3,13 +3,13 @@
 #   2. .gitignore: local env files, Worker dev vars, keys and handoff folders must be ignored.
 #   3. Tracked files: no dev vars, private keys, handoff folders or *.local env files;
 #      a committed .env.* may only hold public settings (see check-env below).
-# Required status check on main and uat ("Security / scan (pull_request)").
+# Required status check on main ("Security / scan (pull_request)").
 name: Security
 
 on:
   pull_request:
   push:
-    branches: [stg, uat, main, master]
+    branches: [stg, main, master]
   workflow_dispatch:
 
 concurrency:
@@ -72,7 +72,7 @@ jobs:
           cd "${GITHUB_WORKSPACE:-$PWD}"
           missing=""
           for p in .env.local .env.stg.local app/.env.local .dev.vars .dev.vars.stg server.pem private.key id_rsa \
-                   .stg-handoff/x .uat-handoff/x .wrangler/x node_modules/x; do
+                   .stg-handoff/x .wrangler/x node_modules/x; do
             git check-ignore -q --no-index "$p" || missing="$missing $p"
           done
           if [ -n "$missing" ]; then
@@ -84,7 +84,7 @@ jobs:
         run: |
           set -euo pipefail
           cd "${GITHUB_WORKSPACE:-$PWD}"
-          bad=$(git ls-files | grep -vE '\.example$' | grep -E '(^|/)\.dev\.vars|(^|/)\.(stg|uat)-handoff/|\.(pem|key|p12|pfx)$|(^|/)id_(rsa|ed25519|ecdsa)$|(^|/)\.env(\.[^/]*)?\.local$|(^|/)credentials\.json$' || true)
+          bad=$(git ls-files | grep -vE '\.example$' | grep -E '(^|/)\.dev\.vars|(^|/)\.stg-handoff/|\.(pem|key|p12|pfx)$|(^|/)id_(rsa|ed25519|ecdsa)$|(^|/)\.env(\.[^/]*)?\.local$|(^|/)credentials\.json$' || true)
           if [ -n "$bad" ]; then
             echo "::error::tracked files that must never be committed:" >&2
             echo "$bad" >&2

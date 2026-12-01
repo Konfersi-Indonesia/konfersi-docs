@@ -3,7 +3,7 @@
 #   Companion to ci.yml `publish` (Gitea → GitHub). Runs on the existing Alpine runner
 #   (no JS actions / actions/checkout — same inline git pattern as ci.yml).
 #
-#   For each of stg, uat, main:
+#   For each of stg, main:
 #     - skip when tips already match (loop break with Gitea→GitHub publish)
 #     - fast-forward when Gitea tip is an ancestor of GitHub tip
 #     - create the branch on Gitea when it is missing
@@ -33,7 +33,7 @@ jobs:
   pull:
     runs-on: ubuntu-latest
     steps:
-      - name: Fast-forward stg / uat / main from GitHub when ahead
+      - name: Fast-forward stg / main from GitHub when ahead
         env:
           TOKEN: "${{ github.token }}"
           DOCS_GITHUB_MIRROR: "${{ vars.DOCS_GITHUB_MIRROR }}"
@@ -51,7 +51,7 @@ jobs:
           git fetch -q --prune origin
           git fetch -q --prune github
 
-          for branch in stg uat main; do
+          for branch in stg main; do
             GH_TIP=$(git rev-parse "github/${branch}" 2>/dev/null || true)
             GT_TIP=$(git rev-parse "origin/${branch}" 2>/dev/null || true)
             if [ -z "${GH_TIP:-}" ]; then

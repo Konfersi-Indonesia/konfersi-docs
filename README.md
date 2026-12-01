@@ -98,11 +98,10 @@ Only this subset of YAML is supported: `key: value`, `key: [a, b]`, and indented
 
 `git.konfersi.com` is internal-only, so the backend (a Cloudflare Worker) reads the **public GitHub mirror**:
 `DOCS_SOURCE_BASE_URL=https://raw.githubusercontent.com/Konfersi-Indonesia/konfersi-docs/{ref}`, where each
-environment follows one ref through `DOCS_SOURCE_REF`: stg (and local dev) read the `stg` branch, uat reads `uat`,
+environment follows one ref through `DOCS_SOURCE_REF`: stg (and local dev) read the `stg` branch,
 and smoke + production read a **release tag** (`vX.Y.Z`), which the release pipeline sets.
 
-Open PRs against `stg`; a merge publishes to the stg docs. `stg` → `uat` publishes to uat, `uat` → `main` prepares a
-release, and publishing a Gitea release (tag `vX.Y.Z` on `main`) releases the docs to production.
+Open PRs against `stg`; a merge publishes to the stg docs. `stg` → `main` prepares a release, and publishing a Gitea release (tag `vX.Y.Z` on `main`) releases the docs to production.
 CI does the rest (see below). An hourly cron re-syncs each backend from its `DOCS_SOURCE_REF` as a safety net.
 
 ## CI/CD
@@ -112,10 +111,10 @@ CI does the rest (see below). An hourly cron re-syncs each backend from its `DOC
 | Job | When | What |
 |---|---|---|
 | `validate` | every push / PR | `node scripts/validate.mjs`: frontmatter, en↔id parity, links and `#anchors` (heading ids as the backend renders them, `scripts/lib/anchors.mjs`), no published page linking to a draft or release-hidden page, allowed HTML, and that every `stable-slugs.json` page exists. |
-| `publish` | push / dispatch on `stg`, `uat` or `main` | 1. Force-mirrors that branch to the same branch on GitHub over SSH with a repo-scoped deploy key (`scripts/mirror-push.sh`). 2. For each env in `DOCS_SYNC_ENVS_<BRANCH>`, runs `scripts/trigger-sync.mjs` with `DOCS_SYNC_BRANCH=<branch>` + `DOCS_SYNC_COMMIT=<sha>` (`scripts/sync-envs.sh`). Without that variable the branch is only mirrored. |
+| `publish` | push / dispatch on `stg` or `main` | 1. Force-mirrors that branch to the same branch on GitHub over SSH with a repo-scoped deploy key (`scripts/mirror-push.sh`). 2. For each env in `DOCS_SYNC_ENVS_<BRANCH>`, runs `scripts/trigger-sync.mjs` with `DOCS_SYNC_BRANCH=<branch>` + `DOCS_SYNC_COMMIT=<sha>` (`scripts/sync-envs.sh`). Without that variable the branch is only mirrored. |
 | `release` | Gitea release **published** with tag `vX.Y.Z` (or a dispatch on that tag) | 1. `scripts/check-release.mjs <tag>`: the tag must equal `v` + `package.json` version and every locale's changelog needs its `## X.Y.Z` entry; the tagged commit must be on `main`; `validate.mjs` runs again. 2. Mirrors `refs/tags/<tag>` to GitHub (same deploy key, no `--force`: a release tag never moves). 3. For each env in `DOCS_SYNC_ENVS_RELEASE`, runs `trigger-sync.mjs` with `DOCS_SYNC_TAG=<tag>`. Unset → a notice, the tag is only mirrored. Pre-releases are skipped with a notice. |
 
-**Reverse pull (GitHub → Gitea):** `.gitea/workflows/pull-from-github.yml` runs once daily (06:00) and on manual dispatch. It fast-forwards `stg` / `uat` / `main` from the public GitHub mirror when Gitea's tip is an ancestor of GitHub's (or the branch is missing on Gitea). Matching tips are skipped (loop break with `publish`). Diverged branches warn and are **not** force-pushed. Uses the same Alpine inline-git pattern as `ci.yml`; push auth is `${{ github.token }}` as oauth2. Optional var: `DOCS_GITHUB_MIRROR` (defaults to `Konfersi-Indonesia/konfersi-docs`).
+**Reverse pull (GitHub → Gitea):** `.gitea/workflows/pull-from-github.yml` runs once daily (06:00) and on manual dispatch. It fast-forwards `stg` / `main` from the public GitHub mirror when Gitea's tip is an ancestor of GitHub's (or the branch is missing on Gitea). Matching tips are skipped (loop break with `publish`). Diverged branches warn and are **not** force-pushed. Uses the same Alpine inline-git pattern as `ci.yml`; push auth is `${{ github.token }}` as oauth2. Optional var: `DOCS_GITHUB_MIRROR` (defaults to `Konfersi-Indonesia/konfersi-docs`).
 
 Branch syncs are signed webhooks **pinned to the pushed commit**, so raw.githubusercontent.com's roughly 5-minute branch cache can't serve stale files. Release syncs are pinned to the tag (`refs/tags/<tag>`); only a backend whose `DOCS_SOURCE_REF` is a release tag accepts them, and it keeps a newer tag the release flow pinned until the release pipeline moves `DOCS_SOURCE_REF` up to it. Requests carry `X-Docs-Sync-Wait: 1`, so the job gets the sync result and fails if the sync fails, or if the backend shows a different docs version than the one it was pinned to. The script then smoke-tests nav, page, search and graph in both languages.
 
@@ -126,15 +125,14 @@ The apps check links in the other direction. The landing page and accounts CI ru
 | Kind | Name | Value |
 |---|---|---|
 | secret | `GH_MIRROR_DEPLOY_KEY` | Private half of the **write** deploy key on the GitHub mirror (GitHub → repo → Settings → Deploy keys). |
-| secret | `DOCS_WEBHOOK_SECRET_STG` (`_UAT`, `_SMOKE`, `_PRODUCTION`) | Random 64-hex value. `platform/konfersi-backend` must hold the **same** value under the same name. |
+| secret | `DOCS_WEBHOOK_SECRET_STG` (`_SMOKE`, `_PRODUCTION`) | Random 64-hex value. `platform/konfersi-backend` must hold the **same** value under the same name. |
 | variable | `DOCS_GITHUB_MIRROR` | `Konfersi-Indonesia/konfersi-docs` |
 | variable | `DOCS_SYNC_ENVS_STG` | `stg`: envs that follow the `stg` branch |
-| variable | `DOCS_SYNC_ENVS_UAT` | `uat`: envs that follow the `uat` branch (unset = mirror only) |
 | variable | `DOCS_SYNC_ENVS_MAIN` | envs that follow `main` (normally unset: production follows release tags) |
 | variable | `DOCS_SYNC_ENVS_RELEASE` | envs that follow release tags, e.g. `production` (and `smoke`); unset = the tag is only mirrored |
-| variable | `DOCS_API_BASE_STG` (`_UAT`, `_SMOKE`, `_PRODUCTION`) | Backend origin reachable from CI and not behind Cloudflare Access, e.g. `https://konfersi-backend-stg.konfersi-indonesia.workers.dev` |
+| variable | `DOCS_API_BASE_STG` (`_SMOKE`, `_PRODUCTION`) | Backend origin reachable from CI and not behind Cloudflare Access, e.g. `https://konfersi-backend-stg.konfersi-indonesia.workers.dev` |
 
-**Backend side** (`platform/konfersi-backend` CI, the stg/uat deploy steps):
+**Backend side** (`platform/konfersi-backend` CI, the stg deploy step):
 
 1. Applies D1 migrations, including the docs tables and FTS.
 2. Deploys.
@@ -169,14 +167,14 @@ The `legal/*` pages are drafted from the facts in the internal "TnC / legal chec
 `stg` publishes every page, including products that are not released yet. `release-scope.json` lists the pages a
 release leaves out (an entry ending in `/` covers a whole folder), each with the reason.
 
-- On the release branches (`uat`, `main`) those pages are `status: draft`, so the backend never publishes them.
+- On the release branch (`main`) those pages are `status: draft`, so the backend never publishes them.
   `node scripts/release-scope.mjs apply` sets them; `node scripts/release-scope.mjs list` shows their status.
-- CI validates `uat`, `main`, release tags and PRs into `uat` / `main` with `validate.mjs --release`. It fails when a
+- CI validates `main`, release tags and PRs into `main` with `validate.mjs --release`. It fails when a
   page in the scope is published there, or when a published page still has open `review` items (unapproved legal
   text). Links to a page left out of the release are warnings: the backend renders them as plain text.
-- A later `stg` → `uat` merge keeps those drafts unless `stg` changed the same lines; if one comes back published,
+- A later `stg` → `main` merge keeps those drafts unless `stg` changed the same lines; if one comes back published,
   CI fails and `apply` fixes it.
-- To release a product's docs, remove its entries from `release-scope.json` on `stg`, then promote. On `uat`,
+- To release a product's docs, remove its entries from `release-scope.json` on `stg`, then promote. On `main`,
   set the pages back to `status: published` in the same promotion.
 - Apps must not link to a left-out page in a released build (`stable-slugs.json` keys in the scope are warned about).
 
@@ -190,7 +188,7 @@ sidebar shows the resulting **docs version**, with a link to the changelog:
 
 | Environment follows | Docs version shown | Example |
 |---|---|---|
-| a branch (stg, uat), synced by CI / webhook | `<version>+<short commit>` | `1.4.0+0123abc` |
+| a branch (stg), synced by CI / webhook | `<version>+<short commit>` | `1.4.0+0123abc` |
 | a release tag (smoke, production) | exactly the tag | `v1.4.0` |
 | a branch read with nothing pinned (manual sync without a ref) | `<version>` | `1.4.0` |
 
@@ -200,7 +198,7 @@ Release tags are **`vX.Y.Z`** (no prefix, no suffix) and must equal `v` + `packa
 
 1. Bump `version` in `package.json`: patch for fixes and wording, minor for new pages or sections, major for restructures or renamed slugs.
 2. Add a `## <version> — <date>` entry at the top of `docs/<locale>/releases/changelog.md`, in every locale. The validator fails if the current version has no entry.
-3. Merge to `stg` (stg docs), `stg` → `uat` (uat docs), then `uat` → `main`. On the `stg` → `uat` promotion, run
+3. Merge to `stg` (stg docs), then `stg` → `main`. On the `stg` → `main` promotion, run
    `node scripts/release-scope.mjs apply` and commit the result (see **Release scope**).
 4. On git.konfersi.com, publish a release on `main` with tag `v<version>`. CI checks it, mirrors the tag and syncs `DOCS_SYNC_ENVS_RELEASE`; the release pipeline sets production's `DOCS_SOURCE_REF` to the tag.
 

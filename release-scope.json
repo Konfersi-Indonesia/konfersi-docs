@@ -1,5 +1,5 @@
 {
-  "$comment": "Pages kept out of releases (the uat and main branches and their vX.Y.Z tags). stg publishes everything; `node scripts/release-scope.mjs apply` marks these pages status: draft on a release branch, and `validate.mjs --release` (CI on uat, main and release tags) fails if one is published there. An entry ending in '/' covers that folder and its overview page. Remove an entry when its product is released. A released page may not link to a hidden page (validate.mjs fails, on stg too) unless the entry has \"links\": \"text\": then the backend shows the link text only.",
+  "$comment": "Pages kept out of releases (the main branch and its vX.Y.Z tags). stg publishes everything; `node scripts/release-scope.mjs apply` marks these pages status: draft on a release branch, and `validate.mjs --release` (CI on main and release tags) fails if one is published there. An entry ending in '/' covers that folder and its overview page. Remove an entry when its product is released. A released page may not link to a hidden page (validate.mjs fails, on stg too) unless the entry has \"links\": \"text\": then the backend shows the link text only.",
   "hide": [
     { "slug": "lab/", "why": "Lab platform not released" },
     { "slug": "using-konfersi/lab-workspace", "why": "Lab platform not released" },
