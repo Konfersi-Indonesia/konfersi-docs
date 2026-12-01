@@ -49,7 +49,9 @@ defaults:
 
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    # 2026-12-01: in a run that publishes (stg / uat / main push or dispatch, a release), validate (a few seconds, no
+    # install) runs on the `deploy` runner too, so the publish never waits behind PR tests; PRs stay on ubuntu-latest.
+    runs-on: ${{ (((github.ref == 'refs/heads/stg' || github.ref == 'refs/heads/uat' || github.ref == 'refs/heads/main') && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')) || github.event_name == 'release' || (github.event_name == 'workflow_dispatch' && startsWith(github.ref, 'refs/tags/v'))) && 'deploy' || 'ubuntu-latest' }}
     steps:
       - name: Checkout
         env:
@@ -89,7 +91,8 @@ jobs:
   publish:
     needs: validate
     if: (github.ref == 'refs/heads/stg' || github.ref == 'refs/heads/uat' || github.ref == 'refs/heads/main') && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
-    runs-on: ubuntu-latest
+    # 2026-12-01: deploy runner label (k3s-runner-3 serves only `deploy`), so a publish never waits behind PR tests.
+    runs-on: deploy
     steps:
       - name: Check configuration
         env:
@@ -174,7 +177,8 @@ jobs:
   release:
     needs: validate
     if: github.event_name == 'release' || (github.event_name == 'workflow_dispatch' && startsWith(github.ref, 'refs/tags/v'))
-    runs-on: ubuntu-latest
+    # 2026-12-01: deploy runner label (k3s-runner-3 serves only `deploy`), so a publish never waits behind PR tests.
+    runs-on: deploy
     steps:
       - name: Resolve the release tag
         env:

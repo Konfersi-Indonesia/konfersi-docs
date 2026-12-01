@@ -44,8 +44,13 @@ jobs:
             aarch64|arm64) A=arm64; SUM=5f2edbe1f49f7b920f9e06e90759947d3c5dfc16f752fb93aaafc17e9d14cf07 ;;
             *) echo "unsupported architecture $(uname -m)" >&2; exit 1 ;;
           esac
+          # 2026-12-01: the Alpine host runner image ships no curl; it was there only when an earlier job on the same runner
+          # had installed it, so this step failed now and then with "curl: command not found". Install it when missing.
+          if ! command -v curl >/dev/null 2>&1; then
+            if [ -f /etc/alpine-release ]; then apk add --no-cache curl; else apt-get update -qq && apt-get install -y -qq curl; fi
+          fi
           T="gitleaks_${V}_linux_${A}.tar.gz"
-          curl -fsSL -o "/tmp/$T" "https://github.com/gitleaks/gitleaks/releases/download/v${V}/${T}"
+          curl -fsSL --retry 3 --retry-delay 2 -o "/tmp/$T" "https://github.com/gitleaks/gitleaks/releases/download/v${V}/${T}"
           echo "${SUM}  /tmp/$T" | sha256sum -c -
           mkdir -p /tmp/gitleaks && tar -xzf "/tmp/$T" -C /tmp/gitleaks gitleaks
 
