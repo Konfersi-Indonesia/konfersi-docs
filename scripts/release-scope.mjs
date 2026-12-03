@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Release scope (release-scope.json): the pages a release leaves out.
 //   node scripts/release-scope.mjs list    print the hidden pages and their status
-//   node scripts/release-scope.mjs apply   mark every hidden page `status: draft` (run on a release branch: uat / main)
+//   node scripts/release-scope.mjs apply   mark every hidden page `status: draft` (run on the release branch: main)
 // stg keeps them published. validate.mjs --release fails if a hidden page is published on a release branch.
 import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from 'node:fs'
 import { join, dirname, resolve, relative } from 'node:path'
