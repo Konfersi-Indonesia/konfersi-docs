@@ -9,6 +9,7 @@
     { "slug": "using-konfersi/mission-planning", "why": "Mission Planning not released" },
     { "slug": "using-konfersi/risk-assessment", "why": "Risk Assessment not released" },
     { "slug": "using-konfersi/metocean-data-sources", "why": "Lab data not released" },
+    { "slug": "using-konfersi/renewable-tools/", "why": "Renewable Tools not released" },
     { "slug": "using-konfersi/api-and-integrations", "why": "developer API not released" },
     { "slug": "using-konfersi/ai-assistants-mcp", "why": "MCP not released" },
     { "slug": "account/security/connected-devices", "why": "Lab extension not released" },
