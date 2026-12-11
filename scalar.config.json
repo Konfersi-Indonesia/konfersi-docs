@@ -114,6 +114,38 @@
                 "icon": "phosphor/regular/waves",
                 "filepath": "docs/en/using-konfersi/metocean-data-sources.md"
               },
+              "/renewable-tools": {
+                "type": "group",
+                "title": "Renewable Tools",
+                "icon": "phosphor/regular/solar-panel",
+                "filepath": "docs/en/using-konfersi/renewable-tools/index.md",
+                "children": {
+                  "/glint-glare": {
+                    "type": "page",
+                    "title": "Glint & Glare",
+                    "icon": "phosphor/regular/sun",
+                    "filepath": "docs/en/using-konfersi/renewable-tools/glint-glare.md"
+                  },
+                  "/shadow-flicker": {
+                    "type": "page",
+                    "title": "Shadow Flicker",
+                    "icon": "phosphor/regular/wind",
+                    "filepath": "docs/en/using-konfersi/renewable-tools/shadow-flicker.md"
+                  },
+                  "/visual-impact": {
+                    "type": "page",
+                    "title": "Visual Impact",
+                    "icon": "phosphor/regular/eye",
+                    "filepath": "docs/en/using-konfersi/renewable-tools/visual-impact.md"
+                  },
+                  "/turbine-noise": {
+                    "type": "page",
+                    "title": "Turbine Noise",
+                    "icon": "phosphor/regular/speaker-high",
+                    "filepath": "docs/en/using-konfersi/renewable-tools/turbine-noise.md"
+                  }
+                }
+              },
               "/courses": {
                 "type": "page",
                 "title": "Courses",
@@ -535,6 +567,38 @@
                 "title": "Sumber data metocean",
                 "icon": "phosphor/regular/waves",
                 "filepath": "docs/id/using-konfersi/metocean-data-sources.md"
+              },
+              "/renewable-tools": {
+                "type": "group",
+                "title": "Renewable Tools",
+                "icon": "phosphor/regular/solar-panel",
+                "filepath": "docs/id/using-konfersi/renewable-tools/index.md",
+                "children": {
+                  "/glint-glare": {
+                    "type": "page",
+                    "title": "Glint & Glare",
+                    "icon": "phosphor/regular/sun",
+                    "filepath": "docs/id/using-konfersi/renewable-tools/glint-glare.md"
+                  },
+                  "/shadow-flicker": {
+                    "type": "page",
+                    "title": "Shadow Flicker",
+                    "icon": "phosphor/regular/wind",
+                    "filepath": "docs/id/using-konfersi/renewable-tools/shadow-flicker.md"
+                  },
+                  "/visual-impact": {
+                    "type": "page",
+                    "title": "Visual Impact",
+                    "icon": "phosphor/regular/eye",
+                    "filepath": "docs/id/using-konfersi/renewable-tools/visual-impact.md"
+                  },
+                  "/turbine-noise": {
+                    "type": "page",
+                    "title": "Kebisingan turbin",
+                    "icon": "phosphor/regular/speaker-high",
+                    "filepath": "docs/id/using-konfersi/renewable-tools/turbine-noise.md"
+                  }
+                }
               },
               "/courses": {
                 "type": "page",
