@@ -4,7 +4,7 @@ description: How to reach the Konfersi team by email or in the Discord community
 tags: [support, help, contact, helpdesk, discord]
 related: [support/faq, trust/security, billing/payments]
 status: published
-updated: 2026-11-12
+updated: 2026-12-18
 ---
 
 Need a hand? Here is how to reach us and how to get the quickest answer.
@@ -35,7 +35,7 @@ If an error screen shows a request ID or reference code, include it. It lets us 
 
 ## Response expectations
 
-We answer support emails in the order they arrive, as quickly as we can. Replies may take longer on weekends and Indonesian public holidays.
+We answer support requests in the order they arrive. The targets for a first reply and for starting work on a critical defect are set out in [Support service levels](../legal/support-sla.md).
 
 If your organisation has a separate agreement with Konfersi, the support terms in that agreement apply.
 

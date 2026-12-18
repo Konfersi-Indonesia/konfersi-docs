@@ -4,7 +4,8 @@ description: Keluaran Konfersi, termasuk hasil Mission Planning dan teks yang di
 tags: [legal, penafian, ai, metocean, mission-planning]
 related: [legal/terms, legal/acceptable-use, legal/privacy, support/contact-support]
 status: published
-updated: 2026-10-09
+updated: 2026-12-18
+review: [tos-v3-structure]
 ---
 
 <scalar-callout type="info">**Berlaku sejak 27 September 2026.** Penafian ini dibuat dalam Bahasa Indonesia dan bahasa Inggris; apabila terdapat pertentangan, versi Bahasa Indonesia yang berlaku.</scalar-callout>
@@ -21,7 +22,8 @@ Penafian ini merupakan bagian dari [Ketentuan Layanan](terms.md) Kami. Penafian 
 2. analisis mengenai dampak lingkungan (termasuk AMDAL) atau dokumen untuk diajukan kepada regulator;
 3. saran navigasi, rute pelayaran, atau keselamatan jiwa, maupun pengganti prakiraan dan peringatan resmi dari otoritas meteorologi dan kemaritiman yang berwenang;
 4. sertifikasi, persetujuan, atau verifikasi dari badan klasifikasi, surveyor penjamin kelautan (*marine warranty surveyor*), atau lembaga sertifikasi lainnya;
-5. nasihat hukum, keuangan, maupun asuransi.
+5. nasihat hukum, keuangan, maupun asuransi;
+6. opini hukum, izin, atau pernyataan kepatuhan terhadap peraturan. Preset regulasi dan indikasi kepatuhan adalah alat bantu teknis sebagaimana diatur dalam [Lampiran B: Renewable Tools](service-terms-renewable-tools.md).
 
 ## 2. Ketidakpastian model dan data
 
@@ -70,7 +72,7 @@ Mission Planning sedang dalam masa peluncuran, dan sebagian fitur dapat terlebih
 
 ## 7. Tanggung jawab
 
-Tanggung jawab Kami sehubungan dengan Keluaran dibatasi sebagaimana diatur dalam angka 16 dan 17 [Ketentuan Layanan](terms.md). Tidak ada ketentuan dalam penafian ini yang membatasi hak yang tidak dapat dikesampingkan berdasarkan hukum Indonesia, termasuk berdasarkan Undang-Undang Nomor 8 Tahun 1999 tentang Perlindungan Konsumen.
+Tanggung jawab Kami sehubungan dengan Keluaran dibatasi sebagaimana diatur dalam angka 18 dan 19 [Ketentuan Layanan](terms.md). Tidak ada ketentuan dalam penafian ini yang membatasi hak yang tidak dapat dikesampingkan berdasarkan hukum Indonesia, termasuk berdasarkan Undang-Undang Nomor 8 Tahun 1999 tentang Perlindungan Konsumen.
 
 ## 8. Kontak
 

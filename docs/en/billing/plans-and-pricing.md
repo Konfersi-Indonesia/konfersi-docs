@@ -21,7 +21,7 @@ Konfersi plans are built around how much of the platform you use: Lab compute, s
 
 For **Enterprise & Operations**, contact us for a custom proposal. The scope, support terms and licensing are agreed in writing with your organisation. See [Contact support](../support/contact-support.md).
 
-Courses (Konfersi Course Series, Web Series and Private Course) are sold separately from platform plans. See [Refunds and cancellation in the Terms of Service](../legal/terms.md#12-refunds-and-cancellation) for how course purchases are handled.
+Courses (Konfersi Course Series, Web Series and Private Course) are sold separately from platform plans. See [Course refunds in Annex D of the Terms of Service](../legal/service-terms-courses.md#1-course-refunds) for how course purchases are handled.
 
 ## How plans work in the Console
 

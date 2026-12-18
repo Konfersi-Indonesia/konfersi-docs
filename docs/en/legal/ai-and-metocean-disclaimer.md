@@ -4,7 +4,8 @@ description: Konfersi Outputs, including Mission Planning results and AI-generat
 tags: [legal, disclaimer, ai, metocean, mission-planning]
 related: [legal/terms, legal/acceptable-use, legal/privacy, support/contact-support]
 status: published
-updated: 2026-09-27
+updated: 2026-12-18
+review: [tos-v3-structure]
 ---
 
 <scalar-callout type="info">**Effective 27 September 2026.** This disclaimer is published in Bahasa Indonesia and English; if the two versions conflict, the Indonesian version prevails.</scalar-callout>
@@ -21,7 +22,8 @@ This disclaimer forms part of our [Terms of Service](terms.md). It explains what
 2. environmental impact assessments (including AMDAL) or documents for submission to a regulator;
 3. navigation, routing or safety-of-life advice, or a replacement for official forecasts and warnings from the competent meteorological and maritime authorities;
 4. a certification, approval or verification by a classification society, marine warranty surveyor or other certifying body;
-5. legal, financial or insurance advice.
+5. legal, financial or insurance advice;
+6. a legal opinion, a permit or a statement of regulatory compliance. Regulatory presets and compliance indications are technical aids, as set out in [Annex B: Renewable Tools](service-terms-renewable-tools.md).
 
 ## 2. Model and data uncertainty
 
@@ -70,7 +72,7 @@ Mission Planning is being rolled out, and some features may be offered first to 
 
 ## 7. Liability
 
-Our liability in connection with Outputs is limited as set out in sections 16 and 17 of the [Terms of Service](terms.md). Nothing in this disclaimer limits rights that cannot be excluded under Indonesian law, including under Law No. 8 of 1999 on Consumer Protection.
+Our liability in connection with Outputs is limited as set out in sections 18 and 19 of the [Terms of Service](terms.md). Nothing in this disclaimer limits rights that cannot be excluded under Indonesian law, including under Law No. 8 of 1999 on Consumer Protection.
 
 ## 8. Contact
 

@@ -4,16 +4,33 @@ description: Perubahan pada setiap rilis Dokumentasi Konfersi, dari yang terbaru
 tags: [catatan rilis, changelog, rilis, versi]
 related: [getting-started/what-is-konfersi, legal/terms, legal/privacy]
 status: published
-updated: 2026-11-21
+updated: 2026-12-18
 ---
 
 Setiap rilis Dokumentasi Konfersi memiliki nomor versi. Versi yang tampil di sidebar dokumentasi adalah rilis yang sedang Anda baca. Rilis yang lebih baru ditampilkan di bagian atas halaman ini.
+
+## 1.6.0 — 18 Desember 2026
+
+Draf versi 3 halaman legal untuk review hukum. Draf ini belum berlaku; Syarat versi 2 masih berlaku.
+
+**Diperbarui**
+
+- [Syarat & Ketentuan](../legal/terms.md): disusun ulang sebagai perjanjian induk dengan lampiran layanan untuk setiap Layanan dan kebijakan pendamping (angka 3). Angka baru tentang entitas penagihan (6), akses Layanan sebagai pengganti lisensi (7), harga, mata uang, pajak, dan pemotongan (13), dukungan (22), arbitrase di BANI (27), dan bukti persetujuan (29.3). Penomoran angka berubah.
+- [Penafian AI & metocean](../legal/ai-and-metocean-disclaimer.md): Keluaran bukan opini hukum, izin, atau pernyataan kepatuhan terhadap peraturan. Halaman ini kini ikut dirilis.
+- [Kebijakan Penggunaan yang Wajar](../legal/acceptable-use.md) dan [Hubungi tim bantuan](../support/contact-support.md): rujukan mengikuti penomoran Syarat yang baru dan tingkat layanan dukungan.
+
+**Baru**
+
+- [Lampiran A: Data Metocean & Mission Planning](../legal/service-terms-metocean.md) dan [Lampiran D: Kursus](../legal/service-terms-courses.md), berisi klausul yang dipindahkan dari Syarat.
+- Lampiran B: Renewable Tools dan Lampiran C: Lab, tidak ikut dirilis sampai Layanan tersebut dirilis.
+- [Privasi: lampiran negara](../legal/privacy-country-annex.md) untuk Singapura, Malaysia, Thailand, dan Vietnam.
+- [Tingkat layanan dukungan](../legal/support-sla.md): balasan pertama paling lambat 1 hari kerja, penanganan cacat kritis dimulai paling lambat 3 hari kerja.
 
 ## 1.4.3 — 21 November 2026
 
 **Diperbarui**
 
-- [Syarat & Ketentuan](../legal/terms.md#6-hal-yang-tidak-termasuk-dalam-layanan), angka 6: Layanan tidak mencakup dasar desain teknik atau kriteria desain teknik yang tersertifikasi atau bercap. Angka 6.2 yang baru: hasil analisis metocean bukan pengganti peringatan cuaca resmi dari otoritas yang berwenang (seperti BMKG) dan hanya dapat digunakan sebagai pertimbangan tambahan yang mendampinginya. Klausul berikutnya kini bernomor 6.3 sampai 6.5.
+- [Syarat & Ketentuan](../legal/terms.md), angka 6: Layanan tidak mencakup dasar desain teknik atau kriteria desain teknik yang tersertifikasi atau bercap. Angka 6.2 yang baru: hasil analisis metocean bukan pengganti peringatan cuaca resmi dari otoritas yang berwenang (seperti BMKG) dan hanya dapat digunakan sebagai pertimbangan tambahan yang mendampinginya. Klausul berikutnya kini bernomor 6.3 sampai 6.5.
 - [Syarat & Ketentuan](../legal/terms.md), angka 14 dan 15: klausul tentang komunitas Konfersi dan kanalnya dihapus.
 - [Apa itu Konfersi?](../getting-started/what-is-konfersi.md#asal-data-kami): asal data kini menyebutkan reanalisis ERA5 dari ECMWF, suhu permukaan laut OSTIA dari UK Met Office, Copernicus Marine (CMEMS), model pasang surut FES2022, dan proyeksi iklim CMIP6.
 
@@ -21,7 +38,7 @@ Setiap rilis Dokumentasi Konfersi memiliki nomor versi. Versi yang tampil di sid
 
 **Diperbarui**
 
-- Tautan ke ketentuan pengembalian dana kini mengarah ke [angka 12 Ketentuan Layanan](../legal/terms.md#12-pengembalian-dana-dan-pembatalan), yaitu ketentuan pengembalian dana dan pembatalan yang mengikat. Angka 12.1 kini menyebutkan bahwa langkah praktis untuk mengajukan pengembalian dana dapat diperoleh dari [tim bantuan](../support/contact-support.md#tagihan-dan-pengembalian-dana); ketentuannya sendiri tidak berubah.
+- Tautan ke ketentuan pengembalian dana kini mengarah ke [angka 12 Ketentuan Layanan](../legal/terms.md), yaitu ketentuan pengembalian dana dan pembatalan yang mengikat. Angka 12.1 kini menyebutkan bahwa langkah praktis untuk mengajukan pengembalian dana dapat diperoleh dari [tim bantuan](../support/contact-support.md#tagihan-dan-pengembalian-dana); ketentuannya sendiri tidak berubah.
 - Tautan ke halaman yang belum diterbitkan kini ditampilkan sebagai teks biasa.
 
 ## 1.4.1 — 12 November 2026
@@ -81,7 +98,7 @@ Rilis publik pertama Dokumentasi Konfersi, dalam Bahasa Indonesia dan bahasa Ing
 
 - [Memulai](../getting-started/what-is-konfersi.md): mengenal Konfersi dan produknya, serta cara [membuat akun](../getting-started/create-account.md) dan [masuk](../getting-started/sign-in.md).
 - Menggunakan Konfersi: Panduan Console, Console & proyek, Ruang kerja Lab, Mission Planning dan sumber data metocean.
-- Paket & tagihan: paket dan harga, [pembayaran](../billing/payments.md), serta [pengembalian dana dan pembatalan](../legal/terms.md#12-pengembalian-dana-dan-pembatalan).
+- Paket & tagihan: paket dan harga, [pembayaran](../billing/payments.md), serta [pengembalian dana dan pembatalan](../legal/terms.md).
 - Bantuan: [hubungi tim bantuan](../support/contact-support.md) dan [pertanyaan umum](../support/faq.md).
 
 **Kebijakan**
