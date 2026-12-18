@@ -137,7 +137,7 @@ Anda wajib mematuhi [Kebijakan Penggunaan yang Wajar](acceptable-use.md) Kami, y
 
 13.1. Harga Paket, modul, tambahan, dan Kursus ditampilkan di Console, di halaman kursus terkait, pada saat pembayaran, atau dalam penawaran tertulis. Harga yang tercantum dalam Konfirmasi Pesanan berlaku untuk pesanan tersebut.
 
-13.2. **Mata uang.** Harga dibayar dalam mata uang negara Entitas Penagihan Anda, sebagaimana ditampilkan pada saat pembayaran dan dalam Konfirmasi Pesanan: Rupiah (IDR) untuk Entitas Penagihan di Indonesia, atau Dolar Amerika Serikat (USD) untuk Entitas Penagihan di luar Indonesia apabila Kami menawarkan penagihan dalam USD. [@sekar: cocokkan dengan Undang-Undang Mata Uang; belum diverifikasi: Undang-Undang Nomor 7 Tahun 2011 tentang Mata Uang, Pasal 21]
+13.2. **Mata uang.** Harga dibayar dalam mata uang negara Entitas Penagihan Anda, sebagaimana ditampilkan pada saat pembayaran dan dalam Konfirmasi Pesanan: Rupiah (IDR) untuk Entitas Penagihan di Indonesia, atau Dolar Amerika Serikat (USD) untuk Entitas Penagihan di luar Indonesia apabila Kami menawarkan penagihan dalam USD. [@sekar: Pasal 21 ayat (1) Undang-Undang Nomor 7 Tahun 2011 tentang Mata Uang mewajibkan Rupiah untuk transaksi di Indonesia, dan Pasal 21 ayat (2) huruf c mengecualikan transaksi perdagangan internasional; konfirmasi bahwa penagihan USD kepada Entitas Penagihan di luar Indonesia termasuk pengecualian tersebut]
 
 13.3. **Pasar.** Pembayaran daring dalam USD ditawarkan kepada Entitas Penagihan di negara yang tercantum di halaman harga. Untuk negara lain, Anda dapat menghubungi tim penjualan Konfersi untuk penawaran tertulis.
 
@@ -247,7 +247,7 @@ Syarat ini, Lampiran Layanan, dan setiap Konfirmasi Pesanan tunduk pada dan dita
 
 27.1. Para pihak akan terlebih dahulu berupaya menyelesaikan setiap sengketa yang timbul dari atau sehubungan dengan Syarat ini melalui musyawarah dengan iktikad baik dalam jangka waktu **30 hari** sejak salah satu pihak memberitahukan sengketa tersebut secara tertulis kepada pihak lainnya.
 
-27.2. Sengketa yang tidak terselesaikan dalam jangka waktu tersebut diselesaikan secara final melalui arbitrase yang diselenggarakan oleh **Badan Arbitrase Nasional Indonesia (BANI)** menurut peraturan prosedur arbitrase BANI yang berlaku pada saat arbitrase dimulai. Tempat arbitrase adalah Jakarta, majelis terdiri atas satu (1) orang arbiter, dan bahasa arbitrase adalah Bahasa Indonesia. Putusan arbitrase bersifat final dan mengikat para pihak. [@sekar: bahasa arbitrase (Indonesia atau Inggris) dan jumlah arbiter; belum diverifikasi: Undang-Undang Nomor 30 Tahun 1999 tentang Arbitrase dan Alternatif Penyelesaian Sengketa]
+27.2. Sengketa yang tidak terselesaikan dalam jangka waktu tersebut diselesaikan secara final melalui arbitrase yang diselenggarakan oleh **Badan Arbitrase Nasional Indonesia (BANI)** menurut peraturan prosedur arbitrase BANI yang berlaku pada saat arbitrase dimulai. Tempat arbitrase adalah Jakarta, majelis terdiri atas satu (1) orang arbiter, dan bahasa arbitrase adalah Bahasa Indonesia. Putusan arbitrase bersifat final dan mengikat para pihak. Ketentuan ini dibuat berdasarkan Undang-Undang Nomor 30 Tahun 1999 tentang Arbitrase dan Alternatif Penyelesaian Sengketa. [@sekar: bahasa arbitrase (Indonesia atau Inggris) dan jumlah arbiter; peraturan BANI yang berlaku saat ini adalah Peraturan dan Prosedur Arbitrase BANI 2025]
 
 27.3. Ketentuan ini tidak membatasi hak konsumen untuk menempuh penyelesaian melalui Badan Penyelesaian Sengketa Konsumen berdasarkan Undang-Undang Nomor 8 Tahun 1999, maupun hak masing-masing pihak untuk memohon tindakan sementara yang mendesak kepada pengadilan yang berwenang guna melindungi hak kekayaan intelektual atau informasi rahasianya. [@sekar: hubungan BANI dengan hak konsumen]
 
@@ -255,7 +255,7 @@ Syarat ini, Lampiran Layanan, dan setiap Konfirmasi Pesanan tunduk pada dan dita
 
 ## 28. Bahasa
 
-Syarat ini, Lampiran Layanan, dan kebijakan pendamping dibuat dalam Bahasa Indonesia dan bahasa Inggris. Kedua versi sama-sama mengikat. Apabila terdapat pertentangan atau ketidaksesuaian antara kedua versi, **versi Bahasa Indonesia yang berlaku**. [belum diverifikasi: Undang-Undang Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, Pasal 31, dan Peraturan Presiden Nomor 63 Tahun 2019 tentang Penggunaan Bahasa Indonesia, Pasal 26]
+Syarat ini, Lampiran Layanan, dan kebijakan pendamping dibuat dalam Bahasa Indonesia dan bahasa Inggris. Kedua versi sama-sama mengikat. Apabila terdapat pertentangan atau ketidaksesuaian antara kedua versi, **versi Bahasa Indonesia yang berlaku**. Ketentuan ini dibuat berdasarkan Pasal 31 Undang-Undang Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, dan Pasal 26 Peraturan Presiden Nomor 63 Tahun 2019 tentang Penggunaan Bahasa Indonesia, yang menetapkan bahwa dalam hal terjadi perbedaan penafsiran, bahasa yang digunakan ialah bahasa yang disepakati dalam perjanjian.
 
 ## 29. Keseluruhan perjanjian, bukti persetujuan, dan keterpisahan
 

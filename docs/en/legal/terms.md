@@ -137,7 +137,7 @@ You must comply with our [Acceptable Use Policy](acceptable-use.md), which forms
 
 13.1. Prices for Plans, modules, add-ons and Courses are shown in the Console, on the relevant course page, at checkout or in a written quotation. The price shown in the Order Confirmation applies to that order.
 
-13.2. **Currency.** Prices are payable in the currency of your Billing Entity's country, as shown at checkout and in the Order Confirmation: Indonesian Rupiah (IDR) for a Billing Entity in Indonesia, or United States Dollars (USD) for a Billing Entity outside Indonesia where we offer USD billing. [@sekar: confirm against the Currency Law; unverified: Law No. 7 of 2011 on Currency, Article 21]
+13.2. **Currency.** Prices are payable in the currency of your Billing Entity's country, as shown at checkout and in the Order Confirmation: Indonesian Rupiah (IDR) for a Billing Entity in Indonesia, or United States Dollars (USD) for a Billing Entity outside Indonesia where we offer USD billing. [@sekar: Law No. 7 of 2011 on Currency, Article 21(1), requires Rupiah for transactions in Indonesia, and Article 21(2)(c) exempts international trade transactions; confirm that USD billing of a Billing Entity outside Indonesia falls under that exemption]
 
 13.3. **Markets.** Online checkout in USD is offered to Billing Entities in the countries listed on the pricing page. For other countries, you may contact Konfersi sales for a written quotation.
 
@@ -247,7 +247,7 @@ These Terms, the Service Annexes and every Order Confirmation are governed by th
 
 27.1. The parties will first try to resolve any dispute arising out of or in connection with these Terms through good-faith negotiation for **30 days** from the date one party notifies the other of the dispute in writing.
 
-27.2. A dispute that is not resolved within that period will be finally settled by arbitration administered by the Indonesian National Board of Arbitration (*Badan Arbitrase Nasional Indonesia*, **BANI**) under its rules of arbitration in force when the arbitration starts. The seat of arbitration is Jakarta, the tribunal consists of one (1) arbitrator, and the language of the arbitration is Indonesian. The award is final and binding on the parties. [@sekar: language of arbitration (Indonesian or English) and number of arbitrators; unverified: Law No. 30 of 1999 on Arbitration and Alternative Dispute Resolution]
+27.2. A dispute that is not resolved within that period will be finally settled by arbitration administered by the Indonesian National Board of Arbitration (*Badan Arbitrase Nasional Indonesia*, **BANI**) under its rules of arbitration in force when the arbitration starts. The seat of arbitration is Jakarta, the tribunal consists of one (1) arbitrator, and the language of the arbitration is Indonesian. The award is final and binding on the parties. This clause is made under Law No. 30 of 1999 on Arbitration and Alternative Dispute Resolution. [@sekar: language of arbitration (Indonesian or English) and number of arbitrators; BANI's current rules are the BANI Arbitration Rules and Procedures 2025]
 
 27.3. This section does not limit the right of a consumer to seek resolution through a Consumer Dispute Settlement Body (*Badan Penyelesaian Sengketa Konsumen*) under Law No. 8 of 1999, or the right of either party to seek urgent interim relief from a competent court to protect its intellectual property or confidential information. [@sekar: relation between BANI and consumer rights]
 
@@ -255,7 +255,7 @@ These Terms, the Service Annexes and every Order Confirmation are governed by th
 
 ## 28. Language
 
-These Terms, the Service Annexes and the companion policies are made in Bahasa Indonesia and English. Both versions are binding. If there is any conflict or inconsistency between the two versions, the **Bahasa Indonesia version prevails**. [unverified: Law No. 24 of 2009 on the National Flag, Language, Emblem and Anthem, Article 31, and Presidential Regulation No. 63 of 2019 on the Use of the Indonesian Language, Article 26]
+These Terms, the Service Annexes and the companion policies are made in Bahasa Indonesia and English. Both versions are binding. If there is any conflict or inconsistency between the two versions, the **Bahasa Indonesia version prevails**. This section is made under Article 31 of Law No. 24 of 2009 on the National Flag, Language, Emblem and Anthem, and Article 26 of Presidential Regulation No. 63 of 2019 on the Use of the Indonesian Language, under which the language agreed in the agreement applies if the versions are interpreted differently.
 
 ## 29. Entire agreement, record of acceptance and severability
 

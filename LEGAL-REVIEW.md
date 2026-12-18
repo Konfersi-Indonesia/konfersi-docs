@@ -67,10 +67,26 @@ Each open point is marked in the page text as **[@sekar: …]**, and each law or
 | `tos-v3-liability` | Terms 19.2 | Cap of 12 months' fees for the Services concerned; same cap for buyers outside Indonesia |
 | `tos-v3-bani` | Terms 27 | BANI arbitration: language (draft: Indonesian; the backend draft proposed English), one arbitrator, seat Jakarta; relation to consumer rights (BPSK) |
 | `tos-v3-language` | Terms 28 | Both versions binding, Indonesian prevails; legal basis |
-| `tos-v3-citations` | Terms 13.2, 27.2, 28; privacy annex | Confirm every cited law against its official text (see the citation list in the version 3 notes) |
+| `tos-v3-citations` | Terms 13.2, 27.2, 28; privacy annex | Confirm every cited law against its official text (citation list below) |
 | `tos-v3-regulatory-presets` | Annex B 1 | Regulatory presets are technical aids, not a legal opinion |
 | `tos-v3-sla` | Support service levels | 1 business day to first reply; work on a critical defect starts within 3 business days (Director, 18 Dec); definition of critical defect and business day; support hours |
 | `privacy-country-annex` | Privacy country annex | Each country's law, rights and transfer basis; the local contact or representative duties, if any |
+
+## Citations checked against official sources (18 Dec 2026)
+
+| Cited in | Law or document | Official source | Status |
+|---|---|---|---|
+| Terms 28 | UU No. 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, Pasal 31 (Indonesian required; foreign party: also its language and/or English; no prevailing-language rule) | peraturan.go.id/files/UU+24+Tahun+2009.pdf | Verified |
+| Terms 28 | Perpres No. 63 Tahun 2019 tentang Penggunaan Bahasa Indonesia, Pasal 26(4) (on a difference in interpretation, the language agreed in the agreement is used) | peraturan.go.id/files/ps63-2019.pdf | Verified |
+| Terms 13.2 | UU No. 7 Tahun 2011 tentang Mata Uang, Pasal 21(1) and 21(2)(c) (international trade transactions exempt) | peraturan.go.id/files/uu7-2011.pdf | Verified; applicability to USD billing is a @sekar point |
+| Terms 14.5, 19.3, 27.3 | UU No. 8 Tahun 1999 tentang Perlindungan Konsumen | peraturan.go.id/files/uu8-1999.pdf | Verified |
+| Terms 19.3, Privacy 5 | UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi, Pasal 56 | peraturan.go.id (Salinan UU Nomor 27 Tahun 2022) | Verified |
+| Terms 27.2 | UU No. 30 Tahun 1999 tentang Arbitrase dan Alternatif Penyelesaian Sengketa | peraturan.go.id/files/uu30-1999.pdf | Verified |
+| Terms 27.2 | Badan Arbitrase Nasional Indonesia (BANI); Peraturan dan Prosedur Arbitrase BANI 2025 | baniarbitration.org (the old domain bani-arb.org no longer belongs to BANI: do not link it) | Verified |
+| Privacy annex 3.1 | Singapore Personal Data Protection Act 2012, s 26 | sso.agc.gov.sg/Act/PDPA2012 | Verified |
+| Privacy annex 3.2 | Malaysia Personal Data Protection Act 2010 [Act 709], amended by Act A1727 (2024); s 129 | pdp.gov.my (reprint as at 15 Sep 2026) | Verified |
+| Privacy annex 3.3 | Thailand Personal Data Protection Act B.E. 2562 (2019), s 28 | official sites not reachable; only unofficial translations seen | **Not verified**, marked in the text |
+| Privacy annex 3.4 | Vietnam Decree 13/2023/ND-CP; Law on Personal Data Protection No. 91/2025/QH15 (passed 26 Jun 2025, in force 1 Jan 2026) | vanban.chinhphu.vn; sbv.gov.vn | Decree verified; Law confirmed from official government pages, its text not read; replacement of Decree 13 **not verified**, marked |
 
 ## Before version 3 goes to production
 
