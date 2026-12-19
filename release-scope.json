@@ -15,6 +15,7 @@
     { "slug": "account/security/connected-devices", "why": "Lab extension not released" },
     { "slug": "billing/plans-and-pricing", "why": "Lab plans not released" },
     { "slug": "billing/refunds-and-cancellation", "why": "refund policy pending legal review" },
-    { "slug": "legal/ai-and-metocean-disclaimer", "why": "Lab and metocean outputs not released", "links": "text", "linksWhy": "binding cross-references in the Terms (6.4, 19.2), Privacy (12.3) and AUP; rewording them is a legal decision, so released pages show them as text" }
+    { "slug": "legal/service-terms-renewable-tools", "why": "Renewable Tools not released", "links": "text", "linksWhy": "the Terms (3.1), the disclaimer and Annex C list it; released pages show the link text until Renewable Tools is released" },
+    { "slug": "legal/service-terms-lab", "why": "Lab platform not released", "links": "text", "linksWhy": "the Terms (3.1) and Annex B list it; released pages show the link text until Lab is released" }
   ]
 }

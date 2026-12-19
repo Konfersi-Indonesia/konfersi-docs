@@ -4,7 +4,7 @@ description: Cara menghubungi tim Konfersi melalui email atau komunitas Discord,
 tags: [bantuan, dukungan, kontak, helpdesk, discord]
 related: [support/faq, trust/security, billing/payments]
 status: published
-updated: 2026-11-12
+updated: 2026-12-18
 ---
 
 Butuh bantuan? Berikut cara menghubungi kami dan mendapatkan jawaban secepat mungkin.
@@ -35,7 +35,7 @@ Jika layar galat menampilkan request ID atau kode referensi, sertakan juga. Deng
 
 ## Perkiraan waktu tanggapan
 
-Kami menjawab email bantuan sesuai urutan masuknya, secepat yang kami bisa. Balasan mungkin lebih lama pada akhir pekan dan hari libur nasional Indonesia.
+Kami menjawab permintaan bantuan sesuai urutan masuknya. Target balasan pertama dan mulai penanganan cacat kritis diatur dalam [Tingkat layanan dukungan](../legal/support-sla.md).
 
 Jika organisasi Anda memiliki perjanjian tersendiri dengan Konfersi, ketentuan dukungan dalam perjanjian tersebut yang berlaku.
 

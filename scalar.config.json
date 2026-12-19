@@ -398,11 +398,41 @@
                 "icon": "phosphor/regular/scroll",
                 "filepath": "docs/en/legal/terms.md"
               },
+              "/service-terms-metocean": {
+                "type": "page",
+                "title": "Annex A: Metocean Data & Mission Planning",
+                "icon": "phosphor/regular/waves",
+                "filepath": "docs/en/legal/service-terms-metocean.md"
+              },
+              "/service-terms-renewable-tools": {
+                "type": "page",
+                "title": "Annex B: Renewable Tools",
+                "icon": "phosphor/regular/wind",
+                "filepath": "docs/en/legal/service-terms-renewable-tools.md"
+              },
+              "/service-terms-lab": {
+                "type": "page",
+                "title": "Annex C: Lab",
+                "icon": "phosphor/regular/flask",
+                "filepath": "docs/en/legal/service-terms-lab.md"
+              },
+              "/service-terms-courses": {
+                "type": "page",
+                "title": "Annex D: Courses",
+                "icon": "phosphor/regular/graduation-cap",
+                "filepath": "docs/en/legal/service-terms-courses.md"
+              },
               "/privacy": {
                 "type": "page",
                 "title": "Privacy Policy",
                 "icon": "phosphor/regular/lock-key",
                 "filepath": "docs/en/legal/privacy.md"
+              },
+              "/privacy-country-annex": {
+                "type": "page",
+                "title": "Privacy: country annex",
+                "icon": "phosphor/regular/map-trifold",
+                "filepath": "docs/en/legal/privacy-country-annex.md"
               },
               "/cookies": {
                 "type": "page",
@@ -421,6 +451,12 @@
                 "title": "AI & metocean disclaimer",
                 "icon": "phosphor/regular/warning-circle",
                 "filepath": "docs/en/legal/ai-and-metocean-disclaimer.md"
+              },
+              "/support-sla": {
+                "type": "page",
+                "title": "Support service levels",
+                "icon": "phosphor/regular/lifebuoy",
+                "filepath": "docs/en/legal/support-sla.md"
               }
             }
           },
@@ -852,11 +888,41 @@
                 "icon": "phosphor/regular/scroll",
                 "filepath": "docs/id/legal/terms.md"
               },
+              "/service-terms-metocean": {
+                "type": "page",
+                "title": "Lampiran A: Data Metocean & Mission Planning",
+                "icon": "phosphor/regular/waves",
+                "filepath": "docs/id/legal/service-terms-metocean.md"
+              },
+              "/service-terms-renewable-tools": {
+                "type": "page",
+                "title": "Lampiran B: Renewable Tools",
+                "icon": "phosphor/regular/wind",
+                "filepath": "docs/id/legal/service-terms-renewable-tools.md"
+              },
+              "/service-terms-lab": {
+                "type": "page",
+                "title": "Lampiran C: Lab",
+                "icon": "phosphor/regular/flask",
+                "filepath": "docs/id/legal/service-terms-lab.md"
+              },
+              "/service-terms-courses": {
+                "type": "page",
+                "title": "Lampiran D: Kursus",
+                "icon": "phosphor/regular/graduation-cap",
+                "filepath": "docs/id/legal/service-terms-courses.md"
+              },
               "/privacy": {
                 "type": "page",
                 "title": "Kebijakan Privasi",
                 "icon": "phosphor/regular/lock-key",
                 "filepath": "docs/id/legal/privacy.md"
+              },
+              "/privacy-country-annex": {
+                "type": "page",
+                "title": "Privasi: lampiran negara",
+                "icon": "phosphor/regular/map-trifold",
+                "filepath": "docs/id/legal/privacy-country-annex.md"
               },
               "/cookies": {
                 "type": "page",
@@ -875,6 +941,12 @@
                 "title": "Penafian AI & metocean",
                 "icon": "phosphor/regular/warning-circle",
                 "filepath": "docs/id/legal/ai-and-metocean-disclaimer.md"
+              },
+              "/support-sla": {
+                "type": "page",
+                "title": "Tingkat layanan dukungan",
+                "icon": "phosphor/regular/lifebuoy",
+                "filepath": "docs/id/legal/support-sla.md"
               }
             }
           },

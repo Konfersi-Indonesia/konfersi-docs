@@ -4,16 +4,33 @@ description: What changed in each release of the Konfersi Docs, newest first.
 tags: [changelog, releases, versions, what's new]
 related: [getting-started/what-is-konfersi, legal/terms, legal/privacy]
 status: published
-updated: 2026-11-21
+updated: 2026-12-18
 ---
 
 Each release of the Konfersi Docs gets a version number. The version shown in the docs sidebar is the release you are reading. Newer releases appear at the top of this page.
+
+## 1.6.0 — 18 December 2026
+
+Draft version 3 of the legal pages for legal review. It is not yet in effect; the Terms version 2 still apply.
+
+**Updated**
+
+- [Terms of Service](../legal/terms.md): restructured as a master agreement with a service annex per Service and companion policies (section 3). New sections on the billing entity (6), access to the Services instead of a licence (7), prices, currency, taxes and withholding (13), support (22), arbitration at BANI (27) and the record of acceptance (29.3). The sections are renumbered.
+- [AI & metocean disclaimer](../legal/ai-and-metocean-disclaimer.md): Outputs are not a legal opinion, a permit or a statement of regulatory compliance. The page is now part of releases.
+- [Acceptable Use Policy](../legal/acceptable-use.md) and [Contact support](../support/contact-support.md): references follow the new Terms numbering and the support service levels.
+
+**New**
+
+- [Annex A: Metocean Data & Mission Planning](../legal/service-terms-metocean.md) and [Annex D: Courses](../legal/service-terms-courses.md), with the clauses moved from the Terms.
+- Annex B: Renewable Tools and Annex C: Lab, kept out of releases until those Services are released.
+- [Privacy: country annex](../legal/privacy-country-annex.md) for Singapore, Malaysia, Thailand and Vietnam.
+- [Support service levels](../legal/support-sla.md): first reply within 1 business day, work on a critical defect starts within 3 business days.
 
 ## 1.4.3 — 21 November 2026
 
 **Updated**
 
-- [Terms of Service](../legal/terms.md#6-what-the-services-do-not-include), section 6: the Services do not include a certified or stamped engineering design basis or engineering design criteria. New 6.2: metocean analysis results are not a substitute for official weather warnings from the competent authorities (such as BMKG) and may be used only as an additional consideration alongside them. The later clauses are renumbered 6.3 to 6.5.
+- [Terms of Service](../legal/terms.md), section 6: the Services do not include a certified or stamped engineering design basis or engineering design criteria. New 6.2: metocean analysis results are not a substitute for official weather warnings from the competent authorities (such as BMKG) and may be used only as an additional consideration alongside them. The later clauses are renumbered 6.3 to 6.5.
 - [Terms of Service](../legal/terms.md), sections 14 and 15: the clauses about the Konfersi community and its channels are removed.
 - [What is Konfersi?](../getting-started/what-is-konfersi.md#where-the-data-comes-from): the data sources now name ECMWF's ERA5 reanalysis, the UK Met Office's OSTIA sea surface temperature, Copernicus Marine (CMEMS), the FES2022 tide model and CMIP6 climate projections.
 
@@ -21,7 +38,7 @@ Each release of the Konfersi Docs gets a version number. The version shown in th
 
 **Updated**
 
-- Links to the refund rules now go to [section 12 of the Terms of Service](../legal/terms.md#12-refunds-and-cancellation), the binding refund and cancellation rules. Terms 12.1 now says the practical steps for requesting a refund are available from [support](../support/contact-support.md#billing-and-refunds); the rules themselves are unchanged.
+- Links to the refund rules now go to [section 12 of the Terms of Service](../legal/terms.md), the binding refund and cancellation rules. Terms 12.1 now says the practical steps for requesting a refund are available from [support](../support/contact-support.md#billing-and-refunds); the rules themselves are unchanged.
 - Links to pages that are not published yet now show as plain text.
 
 ## 1.4.1 — 12 November 2026
@@ -81,7 +98,7 @@ The first public release of the Konfersi Docs, in English and Bahasa Indonesia.
 
 - [Getting started](../getting-started/what-is-konfersi.md): what Konfersi is, its products, and how to [create an account](../getting-started/create-account.md) and [sign in](../getting-started/sign-in.md).
 - Using Konfersi: Console guides, Console & projects, Lab workspace, Mission Planning and metocean data sources.
-- Plans & billing: plans and pricing, [payments](../billing/payments.md), and [refunds and cancellation](../legal/terms.md#12-refunds-and-cancellation).
+- Plans & billing: plans and pricing, [payments](../billing/payments.md), and [refunds and cancellation](../legal/terms.md).
 - Support: [contact support](../support/contact-support.md) and the [FAQ](../support/faq.md).
 
 **Policies**

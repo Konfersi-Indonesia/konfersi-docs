@@ -143,6 +143,10 @@ for (const locale of locales) {
     if (RELEASE && data.status !== 'draft' && (data.review ?? []).length) {
       fail(`${where}: still under review (${data.review.join(', ')}); a release may only publish approved text`)
     }
+    // Legal drafts mark open points inline ([@sekar: …], [unverified: …], [belum diverifikasi: …]); a release may not
+    // publish one even after its "review" list is cleared.
+    const reviewMark = body.match(/\[(@sekar|unverified|belum diverifikasi):/)
+    if (RELEASE && data.status !== 'draft' && reviewMark) fail(`${where}: review marker "${reviewMark[0]}" left in the text`)
     if (data.updated && !/^\d{4}-\d{2}-\d{2}$/.test(data.updated)) fail(`${where}: updated must be YYYY-MM-DD`)
     if (data.description && data.description.length > 200) warnings.push(`${where}: description over 200 chars`)
     for (const key of ['tags', 'related', 'review']) {

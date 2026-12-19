@@ -4,7 +4,8 @@ description: What you may and may not do with Konfersi accounts, data, Outputs, 
 tags: [legal, acceptable-use, aup]
 related: [legal/terms, legal/ai-and-metocean-disclaimer, legal/privacy, trust/security, support/contact-support]
 status: published
-updated: 2026-09-27
+updated: 2026-12-18
+review: [tos-v3-structure]
 ---
 
 <scalar-callout type="info">**Effective 27 September 2026.** This policy is published in Bahasa Indonesia and English; if the two versions conflict, the Indonesian version prevails.</scalar-callout>
@@ -70,7 +71,7 @@ You must not register or use domain names, social media accounts or other identi
 
 ## 8. Enforcement
 
-8.1. If we reasonably believe that you have breached this Policy, we may, in proportion to the seriousness of the breach: remove or disable the relevant content; limit, suspend or stop workloads; suspend or terminate your access or Account under section 13 of the Terms; and report unlawful activity to the competent authorities.
+8.1. If we reasonably believe that you have breached this Policy, we may, in proportion to the seriousness of the breach: remove or disable the relevant content; limit, suspend or stop workloads; suspend or terminate your access or Account under section 15 of the Terms; and report unlawful activity to the competent authorities.
 
 8.2. Where reasonably practicable and lawful, we will notify you and give you an opportunity to explain or correct the breach before we act. We may act immediately where there is a risk to security, to other users or to legal compliance.
 
@@ -78,4 +79,4 @@ You must not register or use domain names, social media accounts or other identi
 
 ## 9. Changes
 
-We may update this Policy under section 20 of the Terms. For questions, see [Contact support](../support/contact-support.md).
+We may update this Policy under section 23 of the Terms. For questions, see [Contact support](../support/contact-support.md).

@@ -4,7 +4,8 @@ description: Cara PT Konfersi Metocean Climate Consultant mengumpulkan, mengguna
 tags: [legal, privasi, uu-pdp, data-pribadi]
 related: [legal/terms, legal/cookies, legal/ai-and-metocean-disclaimer, trust/security, support/contact-support]
 status: published
-updated: 2026-09-27
+updated: 2026-12-18
+review: [privacy-country-annex]
 ---
 
 <scalar-callout type="info">**Berlaku sejak 27 September 2026.** Kebijakan ini dibuat dalam Bahasa Indonesia dan bahasa Inggris; apabila terdapat pertentangan, versi Bahasa Indonesia yang berlaku.</scalar-callout>
@@ -88,6 +89,8 @@ Kami juga menggunakan layanan basis data terkelola untuk menyimpan pesanan pemba
 5.1. Sebagian penyedia layanan Kami beroperasi secara global. Secara khusus, Cloudflare menyajikan Layanan melalui jaringan pusat data global, sedangkan Discord, Google, GitHub, dan Microsoft berkedudukan di luar Indonesia. Anggota tim Kami yang bekerja dari Jepang dapat mengakses Data Pribadi untuk mengoperasikan dan mendukung Layanan.
 
 5.2. Dalam hal Kami mentransfer Data Pribadi ke luar wilayah hukum Negara Republik Indonesia, Kami melakukannya sesuai dengan Pasal 56 UU PDP: Kami memastikan negara penerima memiliki tingkat pelindungan Data Pribadi yang setara atau lebih tinggi, atau terdapat pelindungan yang memadai dan bersifat mengikat, atau, apabila keduanya tidak terpenuhi, Kami memperoleh persetujuan Anda.
+
+5.3. Ketentuan tambahan bagi orang di Singapura, Malaysia, Thailand, dan Vietnam diatur dalam [lampiran negara](privacy-country-annex.md).
 
 ## 6. Jangka waktu penyimpanan
 
