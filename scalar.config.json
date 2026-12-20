@@ -120,6 +120,12 @@
                 "icon": "phosphor/regular/solar-panel",
                 "filepath": "docs/en/using-konfersi/renewable-tools/index.md",
                 "children": {
+                  "/getting-started": {
+                    "type": "page",
+                    "title": "From project to report",
+                    "icon": "phosphor/regular/signpost",
+                    "filepath": "docs/en/using-konfersi/renewable-tools/getting-started.md"
+                  },
                   "/glint-glare": {
                     "type": "page",
                     "title": "Glint & Glare",
@@ -143,6 +149,12 @@
                     "title": "Turbine Noise",
                     "icon": "phosphor/regular/speaker-high",
                     "filepath": "docs/en/using-konfersi/renewable-tools/turbine-noise.md"
+                  },
+                  "/collision-risk": {
+                    "type": "page",
+                    "title": "Collision Risk",
+                    "icon": "phosphor/regular/bird",
+                    "filepath": "docs/en/using-konfersi/renewable-tools/collision-risk.md"
                   }
                 }
               },
@@ -610,6 +622,12 @@
                 "icon": "phosphor/regular/solar-panel",
                 "filepath": "docs/id/using-konfersi/renewable-tools/index.md",
                 "children": {
+                  "/getting-started": {
+                    "type": "page",
+                    "title": "Dari proyek ke laporan",
+                    "icon": "phosphor/regular/signpost",
+                    "filepath": "docs/id/using-konfersi/renewable-tools/getting-started.md"
+                  },
                   "/glint-glare": {
                     "type": "page",
                     "title": "Glint & Glare",
@@ -630,9 +648,15 @@
                   },
                   "/turbine-noise": {
                     "type": "page",
-                    "title": "Kebisingan turbin",
+                    "title": "Kebisingan Turbin",
                     "icon": "phosphor/regular/speaker-high",
                     "filepath": "docs/id/using-konfersi/renewable-tools/turbine-noise.md"
+                  },
+                  "/collision-risk": {
+                    "type": "page",
+                    "title": "Risiko Tabrakan",
+                    "icon": "phosphor/regular/bird",
+                    "filepath": "docs/id/using-konfersi/renewable-tools/collision-risk.md"
                   }
                 }
               },
