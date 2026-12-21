@@ -70,6 +70,7 @@ Each open point is marked in the page text as **[@sekar: …]**, and each law or
 | `tos-v3-citations` | Terms 13.2, 27.2, 28; privacy annex | Confirm every cited law against its official text (citation list below) |
 | `tos-v3-regulatory-presets` | Annex B 1 | Regulatory presets are technical aids, not a legal opinion |
 | `tos-v3-sla` | Support service levels | 1 business day to first reply; work on a critical defect starts within 3 business days (Director, 18 Dec); definition of critical defect and business day; support hours |
+| `tos-wording-1221` | Terms subtitle, 1.1, 2 (Customer Data), 3.1, 4.1, 5.4, 6.3 | EN wording revised as requested by QA (21 Dec 2026, items 1–5, 7, 8). The Indonesian counterparts in the subtitle, 2, 3.1, 5.4 and 6.3 are **proposals**: confirm them, since the Indonesian text prevails. 1.1 and 4.1 already read that way in Indonesian, so they are unchanged. Items 6 (5.1) and 9 (8.1) wait for QA's confirmation |
 | `privacy-country-annex` | Privacy country annex | Each country's law, rights and transfer basis; the local contact or representative duties, if any |
 
 ## Citations checked against official sources (18 Dec 2026)

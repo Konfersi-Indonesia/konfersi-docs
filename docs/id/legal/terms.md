@@ -1,11 +1,11 @@
 ---
 title: Syarat & Ketentuan
-description: Perjanjian induk antara Anda dan PT Konfersi Metocean Climate Consultant atas akun, Console, Lab, Renewable Tools, Mission Planning, dan kursus Konfersi, dengan lampiran layanan untuk setiap layanan.
+description: Perjanjian induk antara Anda dan PT Konfersi Metocean Climate Consultant yang mengatur penggunaan Anda atas Akun, Console, Lab, Renewable Tools, Mission Planning, dan Kursus Konfersi, dengan Lampiran Layanan tersendiri untuk setiap Layanan.
 tags: [legal, syarat-ketentuan, perjanjian]
 related: [legal/service-terms-metocean, legal/service-terms-renewable-tools, legal/service-terms-lab, legal/service-terms-courses, legal/privacy, legal/acceptable-use, legal/ai-and-metocean-disclaimer, legal/cookies, legal/support-sla, support/contact-support]
 status: published
 updated: 2026-12-18
-review: [tos-v3-structure, tos-v3-billing-entity, tos-v3-access, tos-v3-tax, tos-v3-currency, tos-v3-liability, tos-v3-bani, tos-v3-language, tos-v3-payment-providers, tos-v3-citations]
+review: [tos-v3-structure, tos-v3-billing-entity, tos-v3-access, tos-v3-tax, tos-v3-currency, tos-v3-liability, tos-v3-bani, tos-v3-language, tos-v3-payment-providers, tos-v3-citations, tos-wording-1221]
 ---
 
 <scalar-callout type="warning">**Draf versi 3 untuk review hukum, belum berlaku.** Syarat yang berlaku adalah versi 2 (berlaku sejak 27 September 2026). Butir bertanda **[@sekar: …]** masih terbuka untuk review hukum, dan butir bertanda **[belum diverifikasi: …]** belum dicocokkan dengan teks resminya. Versi ini baru berlaku pada tanggal yang ditetapkan setelah disetujui, dengan pemberitahuan sekurang-kurangnya 14 hari.</scalar-callout>
@@ -32,7 +32,7 @@ Dalam Syarat ini:
 - **Mission Planning** adalah modul Console yang memperkirakan waktu henti (*downtime*) operasional akibat kondisi cuaca untuk suatu lokasi, periode, serta perjalanan atau tugas opsional, dan menghasilkan tabel, grafik, dan laporan Mission Planning.
 - **Lampiran Layanan** adalah lampiran Syarat ini untuk Layanan tertentu (angka 3.1).
 - **Entitas Penagihan** adalah perusahaan, lembaga, atau orang perseorangan yang ditagih atas pesanan Anda, sebagaimana diuraikan dalam angka 6.
-- **Data Pelanggan** adalah data, berkas, koordinat, konfigurasi, detail proyek, dan konten lain yang Anda atau kolaborator Anda sampaikan ke dalam Layanan.
+- **Data Pelanggan** adalah data, berkas, koordinat, konfigurasi, detail proyek, dan konten lain yang disampaikan oleh Anda atau kolaborator Anda ke dalam Layanan.
 - **Data Metocean** adalah himpunan data meteorologi, oseanografi, dan iklim yang digunakan atau disediakan oleh Layanan, sebagaimana diuraikan dalam Lampiran Layanan A.
 - **Keluaran** adalah analisis, statistik, grafik, tabel, laporan, teks yang dihasilkan kecerdasan artifisial (AI), dan hasil lain yang dihasilkan Layanan untuk Anda.
 - **Kursus** adalah produk edukasi Konfersi, termasuk Konfersi Course Series, Web Series, dan Private Course, beserta materinya.
@@ -41,7 +41,7 @@ Dalam Syarat ini:
 
 ## 3. Susunan perjanjian
 
-3.1. Perjanjian antara Anda dan Konfersi terdiri atas:
+3.1. Perjanjian antara Anda dan Konfersi terdiri atas hal-hal berikut:
 
 1. Syarat ini, yang berlaku untuk setiap Layanan;
 2. Lampiran Layanan untuk setiap Layanan yang Anda gunakan: [Lampiran A: Data Metocean & Mission Planning](service-terms-metocean.md), [Lampiran B: Renewable Tools](service-terms-renewable-tools.md), [Lampiran C: Lab](service-terms-lab.md), dan [Lampiran D: Kursus](service-terms-courses.md);
@@ -66,7 +66,7 @@ Dalam Syarat ini:
 
 5.3. Segera beri tahu Kami melalui support@konfersi.com apabila Anda menduga adanya penggunaan Akun Anda tanpa izin.
 
-5.4. Anda dapat masuk menggunakan alamat surel dan kata sandi, atau melalui penyedia layanan masuk pihak ketiga yang didukung. Penggunaan penyedia layanan masuk pihak ketiga juga tunduk pada ketentuan penyedia tersebut.
+5.4. Anda dapat masuk menggunakan alamat surel dan kata sandi, atau melalui penyedia layanan masuk pihak ketiga yang didukung. Penggunaan penyedia layanan masuk pihak ketiga mana pun juga tunduk pada syarat dan ketentuan penyedia yang bersangkutan.
 
 ## 6. Entitas Penagihan
 
@@ -74,7 +74,7 @@ Dalam Syarat ini:
 
 6.2. Mata uang pesanan Anda dan pajak yang berlaku mengikuti negara Entitas Penagihan, bukan lokasi Anda atau jaringan yang Anda gunakan (angka 13).
 
-6.3. Kami dapat memverifikasi data tersebut, termasuk terhadap daftar publik, sebelum atau sesudah pemesanan, dan dapat menahan pesanan sampai data terverifikasi. Apabila Anda mengubah data tersebut, data diverifikasi kembali.
+6.3. Kami dapat memverifikasi data tersebut, termasuk terhadap daftar publik, sebelum atau sesudah pemesanan, dan dapat menahan pesanan sampai data terverifikasi. Setiap perubahan atas data tersebut akan melalui proses verifikasi yang sama.
 
 6.4. Apabila data tidak benar atau tidak lengkap, khususnya apabila karenanya diperoleh negara atau mata uang penagihan yang berbeda, Kami dapat menagih selisih harga, pajak, dan biaya, serta, setelah pemberitahuan, menangguhkan atau menutup Akun. Pembayaran yang sudah dilakukan diperhitungkan terhadap jumlah yang terutang. [@sekar: jangka waktu pemberitahuan sebelum penutupan]
 
