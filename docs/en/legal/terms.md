@@ -4,7 +4,7 @@ description: The master agreement between you and PT Konfersi Metocean Climate C
 tags: [legal, terms, agreement]
 related: [legal/service-terms-metocean, legal/service-terms-renewable-tools, legal/service-terms-lab, legal/service-terms-courses, legal/privacy, legal/acceptable-use, legal/ai-and-metocean-disclaimer, legal/cookies, legal/support-sla, support/contact-support]
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 review: [tos-v3-structure, tos-v3-billing-entity, tos-v3-access, tos-v3-tax, tos-v3-currency, tos-v3-liability, tos-v3-bani, tos-v3-language, tos-v3-payment-providers, tos-v3-citations, tos-wording-1221]
 ---
 
@@ -60,7 +60,7 @@ In these Terms:
 
 ## 5. Accounts and security
 
-5.1. You must give accurate and complete registration information and keep it up to date.
+5.1. You must provide accurate, complete and up-to-date registration information.
 
 5.2. You are responsible for keeping your sign-in credentials confidential and for all activity under your Account. Do not share your Account or credentials with anyone. Add colleagues as project collaborators instead.
 

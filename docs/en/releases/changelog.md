@@ -4,10 +4,16 @@ description: What changed in each release of the Konfersi Docs, newest first.
 tags: [changelog, releases, versions, what's new]
 related: [getting-started/what-is-konfersi, legal/terms, legal/privacy]
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 Each release of the Konfersi Docs gets a version number. The version shown in the docs sidebar is the release you are reading. Newer releases appear at the top of this page.
+
+## 1.6.1 — 21 December 2026
+
+**Updated**
+
+- [Terms of Service](../legal/terms.md) (English): clearer wording in the subtitle and sections 1.1, 2 (Customer Data), 3.1, 4.1, 5.1, 5.4, 6.3 and 8.1. The meaning is unchanged. The Indonesian text is unchanged.
 
 ## 1.6.0 — 18 December 2026
 

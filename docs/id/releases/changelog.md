@@ -4,10 +4,16 @@ description: Perubahan pada setiap rilis Dokumentasi Konfersi, dari yang terbaru
 tags: [catatan rilis, changelog, rilis, versi]
 related: [getting-started/what-is-konfersi, legal/terms, legal/privacy]
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 Setiap rilis Dokumentasi Konfersi memiliki nomor versi. Versi yang tampil di sidebar dokumentasi adalah rilis yang sedang Anda baca. Rilis yang lebih baru ditampilkan di bagian atas halaman ini.
+
+## 1.6.1 — 21 Desember 2026
+
+**Diperbarui**
+
+- [Syarat & Ketentuan](../legal/terms.md) (versi bahasa Inggris): susunan kalimat diperjelas pada subjudul dan angka 1.1, 2 (Data Pelanggan), 3.1, 4.1, 5.1, 5.4, 6.3, dan 8.1. Maknanya tidak berubah. Teks bahasa Indonesia tidak berubah.
 
 ## 1.6.0 — 18 Desember 2026
 
