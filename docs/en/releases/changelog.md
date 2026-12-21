@@ -13,7 +13,7 @@ Each release of the Konfersi Docs gets a version number. The version shown in th
 
 **Updated**
 
-- [Terms of Service](../legal/terms.md) (English): clearer wording in the subtitle and sections 1.1, 2 (Customer Data), 3.1, 4.1, 5.1, 5.4, 6.3 and 8.1. The meaning is unchanged. The Indonesian text is unchanged.
+- [Terms of Service](../legal/terms.md) (English): clearer wording in the subtitle and sections 1.1, 2 (Customer Data), 3.1, 4.1, 5.1, 5.4, 6.3 and 8.1, and in [Annex A: Metocean Data & Mission Planning](../legal/service-terms-metocean.md) (draft notice, capitalised terms, 3.1). The meaning is unchanged. The Indonesian texts are unchanged.
 
 ## 1.6.0 — 18 December 2026
 

@@ -13,7 +13,7 @@ Setiap rilis Dokumentasi Konfersi memiliki nomor versi. Versi yang tampil di sid
 
 **Diperbarui**
 
-- [Syarat & Ketentuan](../legal/terms.md) (versi bahasa Inggris): susunan kalimat diperjelas pada subjudul dan angka 1.1, 2 (Data Pelanggan), 3.1, 4.1, 5.1, 5.4, 6.3, dan 8.1. Maknanya tidak berubah. Teks bahasa Indonesia tidak berubah.
+- [Syarat & Ketentuan](../legal/terms.md) (versi bahasa Inggris): susunan kalimat diperjelas pada subjudul dan angka 1.1, 2 (Data Pelanggan), 3.1, 4.1, 5.1, 5.4, 6.3, dan 8.1, serta [Lampiran A: Data Metocean & Mission Planning](../legal/service-terms-metocean.md) (kotak draf, istilah berhuruf kapital, 3.1). Maknanya tidak berubah. Teks bahasa Indonesia tidak berubah.
 
 ## 1.6.0 — 18 Desember 2026
 
