@@ -4,7 +4,7 @@ description: Service terms for Metocean Data and Mission Planning, an annex to t
 tags: [legal, terms, annex, metocean, mission-planning]
 related: [legal/terms, legal/ai-and-metocean-disclaimer, legal/acceptable-use, support/contact-support]
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 review: [tos-v3-structure, tos-wording-1221]
 ---
 
