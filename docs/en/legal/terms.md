@@ -5,7 +5,7 @@ tags: [legal, terms, agreement]
 related: [legal/service-terms-metocean, legal/service-terms-renewable-tools, legal/service-terms-lab, legal/service-terms-courses, legal/privacy, legal/acceptable-use, legal/ai-and-metocean-disclaimer, legal/cookies, legal/support-sla, support/contact-support]
 status: published
 updated: 2026-12-21
-review: [tos-v3-structure, tos-v3-billing-entity, tos-v3-access, tos-v3-tax, tos-v3-currency, tos-v3-liability, tos-v3-bani, tos-v3-language, tos-v3-payment-providers, tos-v3-citations, tos-wording-1221]
+review: [tos-v3-structure, tos-v3-billing-entity, tos-v3-access, tos-v3-tax, tos-v3-currency, tos-v3-liability, tos-v3-bani, tos-v3-language, tos-v3-payment-providers, tos-v3-citations]
 ---
 
 <scalar-callout type="warning">**Draft version 3 for legal review, not yet in effect.** The Terms in effect are version 2 (effective 27 September 2026). Items marked **[@sekar: …]** are open for legal review, and items marked **[unverified: …]** have not yet been checked against the official text. This version takes effect only on the date set after approval, with at least 14 days' notice.</scalar-callout>
@@ -48,7 +48,7 @@ In these Terms:
 3. the companion policies: the [Privacy Policy](privacy.md) with its [country annex](privacy-country-annex.md), the [Acceptable Use Policy](acceptable-use.md), the [AI & metocean disclaimer](ai-and-metocean-disclaimer.md), the [Cookie Notice](cookies.md) and the [Support service levels](support-sla.md);
 4. each Order Confirmation.
 
-3.2. A Service Annex applies only to the Service it covers. If a Service Annex conflicts with these Terms, the Service Annex prevails for that Service. An Order Confirmation prevails only for the price, currency, quantity, term and Plan of that order. A separate signed agreement or SOW prevails as described in section 29.2. [@sekar: confirm this order of precedence]
+3.2. A Service Annex applies only to the Service it covers. If a Service Annex conflicts with these Terms, the Service Annex prevails for that Service. An Order Confirmation prevails only for the price, currency, quantity, term and Plan of that order. A separate signed agreement or SOW prevails as described in section 29.2.
 
 ## 4. Eligibility
 

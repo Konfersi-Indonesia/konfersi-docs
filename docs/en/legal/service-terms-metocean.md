@@ -5,7 +5,7 @@ tags: [legal, terms, annex, metocean, mission-planning]
 related: [legal/terms, legal/ai-and-metocean-disclaimer, legal/acceptable-use, support/contact-support]
 status: published
 updated: 2026-12-21
-review: [tos-v3-structure, tos-wording-1221]
+review: [tos-v3-structure]
 ---
 
 <scalar-callout type="warning">**Draft for legal review, not yet in effect.** Part of version 3 of the [Terms of Service](terms.md). Until this annex takes effect, the same rules apply under sections 6, 10 and 19.2 of version 2 of the Terms.</scalar-callout>

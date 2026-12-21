@@ -58,7 +58,7 @@ Each open point is marked in the page text as **[@sekar: …]**, and each law or
 
 | Review id | Where | Decision needed |
 |---|---|---|
-| `tos-v3-structure` | Terms 3, all annexes, disclaimer, AUP | Order of precedence (signed agreement > Order Confirmation for price/term > annex for its Service > Terms > policies); renumbered cross-references |
+| `tos-v3-structure` | Terms 3, all annexes, disclaimer, AUP | Order of precedence (signed agreement > Order Confirmation for price/term > annex for its Service > Terms > policies); renumbered cross-references. Terms 3.2 confirmed by @sekar on 21 Dec 2026 (marker removed); the rest stays open |
 | `tos-v3-billing-entity` | Terms 6 | Billing entity and NPWP duties; consequences of false details (invoice the difference, suspend, close); notice period before closure |
 | `tos-v3-access` | Terms 7, Annex C 3 | "Access to an online service, no licence of software" wording (service vs royalty classification) |
 | `tos-v3-tax` | Terms 13.4–13.8 | Prices exclusive of taxes; gross-up of withholding; 30 days for the withholding slip; reverse charge; tax-treaty certificate; whether any clause differs per country |
@@ -70,8 +70,9 @@ Each open point is marked in the page text as **[@sekar: …]**, and each law or
 | `tos-v3-citations` | Terms 13.2, 27.2, 28; privacy annex | Confirm every cited law against its official text (citation list below) |
 | `tos-v3-regulatory-presets` | Annex B 1 | Regulatory presets are technical aids, not a legal opinion |
 | `tos-v3-sla` | Support service levels | 1 business day to first reply; work on a critical defect starts within 3 business days (Director, 18 Dec); definition of critical defect and business day; support hours |
-| `tos-wording-1221` | Terms (English) subtitle, 1.1, 2 (Customer Data), 3.1, 4.1, 5.1, 5.4, 6.3, 8.1, version date 21 Dec 2026; Annex A (English) draft notice, introduction (capitalised terms), 3.1, version date 21 Dec 2026 | English wording revised as requested by QA (21 Dec 2026: Terms items 1–9, Annex A items A1–A3, all final); final check of the legal wording. The Indonesian texts and their dates are unchanged |
 | `privacy-country-annex` | Privacy country annex | Each country's law, rights and transfer basis; the local contact or representative duties, if any |
+
+Confirmed by @sekar on 21 Dec 2026 (through QA): the English wording revisions requested by QA in the Terms (subtitle, 1.1, 2 Customer Data, 3.1, 4.1, 5.1, 5.4, 6.3, 8.1, version date 21 Dec 2026) and in Annex A (draft notice, introduction, 3.1, version date 21 Dec 2026), and the order of precedence in Terms 3.2. Review id `tos-wording-1221` is closed. The Indonesian texts were not changed apart from removing the 3.2 marker.
 
 ## Citations checked against official sources (18 Dec 2026)
 

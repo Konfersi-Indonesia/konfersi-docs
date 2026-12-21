@@ -48,7 +48,7 @@ Dalam Syarat ini:
 3. kebijakan pendamping: [Kebijakan Privasi](privacy.md) beserta [lampiran negaranya](privacy-country-annex.md), [Kebijakan Penggunaan yang Wajar](acceptable-use.md), [Penafian AI & metocean](ai-and-metocean-disclaimer.md), [Pemberitahuan Cookie](cookies.md), dan [Tingkat layanan dukungan](support-sla.md);
 4. setiap Konfirmasi Pesanan.
 
-3.2. Lampiran Layanan hanya berlaku untuk Layanan yang diaturnya. Apabila suatu Lampiran Layanan bertentangan dengan Syarat ini, Lampiran Layanan tersebut yang berlaku untuk Layanan itu. Konfirmasi Pesanan hanya berlaku di atas dokumen lain untuk harga, mata uang, jumlah, jangka waktu, dan Paket dari pesanan tersebut. Perjanjian atau SOW terpisah yang ditandatangani berlaku sebagaimana diatur dalam angka 29.2. [@sekar: konfirmasi urutan keberlakuan ini]
+3.2. Lampiran Layanan hanya berlaku untuk Layanan yang diaturnya. Apabila suatu Lampiran Layanan bertentangan dengan Syarat ini, Lampiran Layanan tersebut yang berlaku untuk Layanan itu. Konfirmasi Pesanan hanya berlaku di atas dokumen lain untuk harga, mata uang, jumlah, jangka waktu, dan Paket dari pesanan tersebut. Perjanjian atau SOW terpisah yang ditandatangani berlaku sebagaimana diatur dalam angka 29.2.
 
 ## 4. Persyaratan pengguna
 
