@@ -90,7 +90,7 @@ In these Terms:
 
 ## 8. What the Services do not include
 
-8.1. The Services are digital decision-support tools. Unless we agree otherwise in a separate signed consulting agreement or statement of work ("**SOW**"), the Services do **not** include and must not be represented as:
+8.1. The Services are digital decision-support tools. Unless otherwise agreed in a separate consulting agreement or statement of work ("**SOW**") signed by the parties, the Services do **not** include, and must not be represented as including, any of the following:
 
 1. a certified or stamped engineering design basis or engineering design criteria;
 2. navigation, routing or safety-of-life advice, or a substitute for official weather warnings;
