@@ -1,10 +1,10 @@
 ---
 title: Terms of Service
-description: The master agreement between you and PT Konfersi Metocean Climate Consultant for Konfersi accounts, Console, Lab, Renewable Tools, Mission Planning and courses, with a service annex for each service.
+description: The master agreement between you and PT Konfersi Metocean Climate Consultant governing your use of Konfersi Accounts, Console, Lab, Renewable Tools, Mission Planning and Courses, with a separate Service Annex for each Service.
 tags: [legal, terms, agreement]
 related: [legal/service-terms-metocean, legal/service-terms-renewable-tools, legal/service-terms-lab, legal/service-terms-courses, legal/privacy, legal/acceptable-use, legal/ai-and-metocean-disclaimer, legal/cookies, legal/support-sla, support/contact-support]
 status: published
-updated: 2026-12-18
+updated: 2026-12-21
 review: [tos-v3-structure, tos-v3-billing-entity, tos-v3-access, tos-v3-tax, tos-v3-currency, tos-v3-liability, tos-v3-bani, tos-v3-language, tos-v3-payment-providers, tos-v3-citations]
 ---
 
@@ -16,7 +16,7 @@ These Terms of Service ("**Terms**") are the master agreement for your access to
 
 ## 1. Parties
 
-1.1. These Terms are an agreement between **PT Konfersi Metocean Climate Consultant**, a limited liability company (*perseroan terbatas*) established under the laws of the Republic of Indonesia with Business Identification Number (NIB) 2009240105369, with its office at Jl. Percetakan Negara No. C230, Rawasari, Jakarta Pusat, DKI Jakarta, Indonesia ("**Konfersi**", "**we**", "**us**" or "**our**"), and the person or entity that uses the Services ("**User**", "**you**" or "**your**").
+1.1. These Terms are an agreement between **PT Konfersi Metocean Climate Consultant**, a limited liability company (*perseroan terbatas*) established under the laws of the Republic of Indonesia with Business Identification Number (NIB) 2009240105369, with its office at Jl. Percetakan Negara No. C230, Rawasari, Jakarta Pusat, DKI Jakarta, Indonesia ("**Konfersi**", "**we**", "**us**" or "**our**"), and the person or entity using the Services ("**User**", "**you**" or "**your**").
 
 1.2. If you use the Services on behalf of a company, institution or other legal entity, "you" also means that entity, and you confirm that you are authorised to bind it to these Terms.
 
@@ -32,7 +32,7 @@ In these Terms:
 - **Mission Planning** means the Console module that estimates operational weather downtime for a location, period and optional trips or tasks, and produces tables, charts and a Mission Planning report.
 - **Service Annex** means the annex to these Terms for a particular Service (section 3.1).
 - **Billing Entity** means the company, institution or person that is invoiced for your orders, as described in section 6.
-- **Customer Data** means data, files, coordinates, configurations, project details and other content that you or your collaborators submit to the Services.
+- **Customer Data** means data, files, coordinates, configurations, project details and other content submitted by you or your collaborators to the Services.
 - **Metocean Data** means meteorological, oceanographic and climate datasets that the Services use or make available, as described in Service Annex A.
 - **Outputs** means analyses, statistics, charts, tables, reports, AI-generated text and other results that the Services generate for you.
 - **Courses** means Konfersi educational products, including the Konfersi Course Series, Web Series and Private Courses, and their materials.
@@ -41,18 +41,18 @@ In these Terms:
 
 ## 3. How the agreement is structured
 
-3.1. The agreement between you and Konfersi consists of:
+3.1. The agreement between you and Konfersi comprises the following:
 
 1. these Terms, which apply to every Service;
 2. the Service Annex for each Service you use: [Annex A: Metocean Data & Mission Planning](service-terms-metocean.md), [Annex B: Renewable Tools](service-terms-renewable-tools.md), [Annex C: Lab](service-terms-lab.md) and [Annex D: Courses](service-terms-courses.md);
 3. the companion policies: the [Privacy Policy](privacy.md) with its [country annex](privacy-country-annex.md), the [Acceptable Use Policy](acceptable-use.md), the [AI & metocean disclaimer](ai-and-metocean-disclaimer.md), the [Cookie Notice](cookies.md) and the [Support service levels](support-sla.md);
 4. each Order Confirmation.
 
-3.2. A Service Annex applies only to the Service it covers. If a Service Annex conflicts with these Terms, the Service Annex prevails for that Service. An Order Confirmation prevails only for the price, currency, quantity, term and Plan of that order. A separate signed agreement or SOW prevails as described in section 29.2. [@sekar: confirm this order of precedence]
+3.2. A Service Annex applies only to the Service it covers. If a Service Annex conflicts with these Terms, the Service Annex prevails for that Service. An Order Confirmation prevails only for the price, currency, quantity, term and Plan of that order. A separate signed agreement or SOW prevails as described in section 29.2.
 
 ## 4. Eligibility
 
-4.1. You must be at least 18 years old, or have the consent and supervision of a parent or legal guardian who agrees to these Terms on your behalf, to create an Account or buy a Plan.
+4.1. To create an Account or purchase a Plan, you must be at least 18 years old or have the consent and supervision of a parent or legal guardian who agrees to these Terms on your behalf.
 
 4.2. If you register on behalf of an organisation, you confirm that you have the authority to accept these Terms for it and that the organisation details you give are accurate.
 
@@ -60,13 +60,13 @@ In these Terms:
 
 ## 5. Accounts and security
 
-5.1. You must give accurate and complete registration information and keep it up to date.
+5.1. You must provide accurate, complete and up-to-date registration information.
 
 5.2. You are responsible for keeping your sign-in credentials confidential and for all activity under your Account. Do not share your Account or credentials with anyone. Add colleagues as project collaborators instead.
 
 5.3. Notify us immediately at support@konfersi.com if you suspect unauthorised use of your Account.
 
-5.4. You may sign in with an email address and password or with a supported third-party sign-in provider. Your use of a third-party sign-in provider is also subject to that provider's terms.
+5.4. You may sign in with an email address and password or with a supported third-party sign-in provider. Your use of any third-party sign-in provider is also subject to the applicable provider's terms and conditions.
 
 ## 6. Billing Entity
 
@@ -74,7 +74,7 @@ In these Terms:
 
 6.2. The currency of your orders and the taxes that apply follow the country of the Billing Entity, not your location or the network you use (section 13).
 
-6.3. We may verify these details, including against public registers, before or after an order, and may hold an order until they are verified. When you change the details, they are verified again.
+6.3. We may verify these details, including against public registers, before or after an order, and may hold an order until they are verified. Any changes to these details will be subject to the same verification process.
 
 6.4. If the details are incorrect or incomplete, and in particular if a different billing country or currency was obtained through them, we may invoice the difference in price, taxes and costs and, after notice, suspend or close the Account. Payments already made are applied to the amount due. [@sekar: notice period before closure]
 
@@ -90,7 +90,7 @@ In these Terms:
 
 ## 8. What the Services do not include
 
-8.1. The Services are digital decision-support tools. Unless we agree otherwise in a separate signed consulting agreement or statement of work ("**SOW**"), the Services do **not** include and must not be represented as:
+8.1. The Services are digital decision-support tools. Unless otherwise agreed in a separate consulting agreement or statement of work ("**SOW**") signed by the parties, the Services do **not** include, and must not be represented as including, any of the following:
 
 1. a certified or stamped engineering design basis or engineering design criteria;
 2. navigation, routing or safety-of-life advice, or a substitute for official weather warnings;
