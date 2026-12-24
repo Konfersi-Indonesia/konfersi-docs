@@ -88,7 +88,7 @@ Confirmed by @sekar on 21 Dec 2026 (through QA): the English wording revisions r
 | Privacy annex 3.1 | Singapore Personal Data Protection Act 2012, s 26 | sso.agc.gov.sg/Act/PDPA2012 | Verified |
 | Privacy annex 3.2 | Malaysia Personal Data Protection Act 2010 [Act 709], amended by Act A1727 (2024); s 129 | pdp.gov.my (reprint as at 15 Sep 2026) | Verified |
 | Privacy annex 3.3 | Thailand Personal Data Protection Act B.E. 2562 (2019), s 28 | official sites not reachable; only unofficial translations seen | **Not verified**, marked in the text |
-| Privacy annex 3.4 | Vietnam Decree 13/2023/ND-CP; Law on Personal Data Protection No. 91/2025/QH15 (passed 26 Jun 2025, in force 1 Jan 2026) | vanban.chinhphu.vn; sbv.gov.vn | Decree verified; Law confirmed from official government pages, its text not read; replacement of Decree 13 **not verified**, marked |
+| Privacy annex 3.4 | Vietnam Decree 13/2023/ND-CP; Law on Personal Data Protection No. 91/2025/QH15 (passed 26 Jun 2025, in force 1 Jan 2026) | vanban.chinhphu.vn; sbv.gov.vn | Decree 13 verified; Law confirmed from official government pages, its text not read. Decree 13 ceased on 1 Jan 2026: Decree 356/2025/ND-CP, Article 42 (congbao.chinhphu.vn, Official Gazette no. 18 of 18 Jan 2026), checked 24 Dec 2026 |
 
 ## Before version 3 goes to production
 

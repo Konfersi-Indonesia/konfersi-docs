@@ -36,7 +36,7 @@ Personal Data Protection Act 2010 [Act 709], sebagaimana diubah dengan Personal 
 
 ### 3.4. Vietnam
 
-Undang-Undang Pelindungan Data Pribadi Vietnam (Undang-Undang Nomor 91/2025/QH15, berlaku sejak 1 Januari 2026) beserta peraturan pelaksanaannya berlaku atas pemrosesan Data Pribadi Anda di Vietnam. Sebelum tanggal tersebut berlaku Dekret Nomor 13/2023/ND-CP tentang pelindungan data pribadi. [belum diverifikasi: apakah Dekret Nomor 13/2023/ND-CP telah diganti dengan dekret pelaksanaan yang baru] [@sekar: kewajiban penilaian dampak dan pelaporan transfer lintas batas, bila ada]
+Undang-Undang Pelindungan Data Pribadi Vietnam (Undang-Undang Nomor 91/2025/QH15, berlaku sejak 1 Januari 2026) beserta peraturan pelaksanaannya, termasuk Dekret Nomor 356/2025/ND-CP, berlaku atas pemrosesan Data Pribadi Anda di Vietnam. Sebelum tanggal tersebut berlaku Dekret Nomor 13/2023/ND-CP tentang pelindungan data pribadi. [@sekar: kewajiban penilaian dampak dan pelaporan transfer lintas batas, bila ada]
 
 ## 4. Kontak
 

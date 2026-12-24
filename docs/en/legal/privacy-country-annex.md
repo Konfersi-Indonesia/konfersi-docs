@@ -36,7 +36,7 @@ The Personal Data Protection Act 2010 [Act 709], as amended by the Personal Data
 
 ### 3.4. Vietnam
 
-The Law on Personal Data Protection (Law No. 91/2025/QH15, in force from 1 January 2026) and its implementing regulations apply to our processing of your personal data in Vietnam. Decree No. 13/2023/ND-CP on personal data protection applied before that date. [unverified: whether Decree No. 13/2023/ND-CP has been replaced by a new implementing decree] [@sekar: impact assessment and cross-border transfer filing duties, if any]
+The Law on Personal Data Protection (Law No. 91/2025/QH15, in force from 1 January 2026) and its implementing regulations, including Decree No. 356/2025/ND-CP, apply to our processing of your personal data in Vietnam. Decree No. 13/2023/ND-CP on personal data protection applied before that date. [@sekar: impact assessment and cross-border transfer filing duties, if any]
 
 ## 4. Contact
 
